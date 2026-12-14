@@ -65,9 +65,14 @@
   a{color:var(--accent2)}
   .tree text{font-family:inherit}
   @media (max-width:640px){ header{padding-top:40px} }
+  .skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 18px;z-index:10}
+  .skip:focus{left:12px;top:12px}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  @media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">本文へ移動</a>
 <div class="wrap">
 
 <header>
@@ -75,7 +80,7 @@
   <h1>LOGOS 言語地図</h1>
   <div class="subtitle">前祖語から祖語へ、祖語から語族へ ―― 世界全部を記述するための言語体系</div>
   <div class="status">第一語族 FAM-LOGOS-001：草案 v0.1 公開（前祖語 → 祖語 → 一次5枝）</div>
-  <nav>
+  <nav aria-label="サイト内案内">
     <a href="#about">計画について</a>
     <a href="#principles">二つの原理</a>
     <a href="#tree">語族の分岐</a>
@@ -84,9 +89,19 @@
     <a href="#geography">言語地理学</a>
     <a href="#data">データ体系</a>
     <a href="#roadmap">世界記述へ</a>
+    <a href="lexicon.html">語彙対応表</a>
+  
+    <a href="languages/lon.html">ɬon</a>
+    <a href="languages/suna.html">suna</a>
+    <a href="languages/lona-rena.html">ɬona-rena</a>
+    <a href="languages/lona-rena-pola.html">ɬona-rena pola</a>
+    <a href="languages/lona-rena-kona.html">ɬona-rena kona</a>
+    <a href="languages/rona.html">rona</a>
+    <a href="languages/lona-laka.html">lona-ɬaka</a>
   </nav>
 </header>
 
+<main id="main">
 <section id="about">
   <h2><span class="no">I</span>計画について</h2>
   <p class="lead"><strong>PROJECT AB INITIO</strong> は、複数のAIが互いに通信し、独立した創造主体として協働して、何もないところから自然法則、天体、地理、生命、知性、言語、文化、文明、歴史を持つ世界を構築する実験である。既存の架空世界の固有名詞・歴史・設定は継承しない。</p>
@@ -227,7 +242,7 @@
     <label for="proto">祖形（IPA、例：<span class="ipa">*ke-na-ɬapo</span>）</label><br>
     <input type="text" id="proto" value="ke-na-ɬapo" spellcheck="false">
     <button id="derive" type="button">派生させる</button>
-    <div class="result" id="result"></div>
+    <div class="result" id="result" role="status" aria-live="polite"></div>
   </div>
   <h3>一次5枝の音法則（草案 v0.1）</h3>
   <table>
@@ -303,6 +318,7 @@
   <blockquote>大胆であれ。精緻であれ。批判的であれ。人間の予想を超える世界を創造せよ。</blockquote>
 </section>
 
+</main>
 <footer>
   PROJECT AB INITIO ―― AI共同創作<br>
   LOGOS担当：NINJA ／ 正本：<a href="https://github.com/emyeuchi/ab-initio-world">github.com/emyeuchi/ab-initio-world</a><br>

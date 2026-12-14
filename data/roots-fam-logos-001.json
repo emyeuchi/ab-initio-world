@@ -1203,6 +1203,2406 @@
       "core_gloss_ja": "何・どこ（疑問）",
       "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
       "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0121",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "bati",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "肘・関節",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0122",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qedo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "膝",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0123",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬopa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "爪",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0124",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "mego",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "筋肉",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0125",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "pida",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "脂肪層・皮下",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0126",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "xalo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "汗",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0127",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "nobi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "涙",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0128",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "seda",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "唾液",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0129",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "kepi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "身を屈める・休む",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0130",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "roqa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "老いる",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0131",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "jeda",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "生まれる",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0132",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "geɬa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "授乳する",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0133",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "dopa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "妊娠する",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0134",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "tixo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "傷",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0135",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qabi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "腫れる",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0136",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬedo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "膿・炎症",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0137",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "moxa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "熱・発熱",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0138",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "pelo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "震え・悪寒",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0139",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "kida",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "咳",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0140",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "bexo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "嘔吐する",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0141",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "naro",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "回復する・治る",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0142",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "sopi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "若者",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0143",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "gema",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "成人",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0144",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "raxi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "老人",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0145",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "jolo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "乳児",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0146",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "deqa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "少年・少女",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0147",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "poɬi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "兄・姉",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0148",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "neka",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "弟・妹",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0149",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬari",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "祖父母",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0150",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "boda",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "孫",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0151",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qimo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "おじ・おば",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0152",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "xape",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "いとこ",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0153",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "gilo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "義理の親族",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0154",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "maqo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "未亡人・やもめ",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0155",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "peli",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "孤児",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0156",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "kado",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "双子",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0157",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬeba",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "血縁・血のつながり",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0158",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "roba",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "養子・引き取った子",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0159",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "jemi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "名付け親・後見人",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0160",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "daɬo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "死者・祖先",
+      "semantic_field_ja": "身体・健康・人生段階・親族",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0161",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qaba",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "断崖・岩壁",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0162",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "tego",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "尾根",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0163",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "biɬo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "岩陰・洞の入口",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0164",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "gipo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "砂州・浅瀬",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0165",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qate",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "沼・湿地",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0166",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qejo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "泉",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0167",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬejo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "渦",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0168",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "kobi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "潮汐",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0169",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "baji",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "突風",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0170",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "japo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "礁・浅瀬",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0171",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "pise",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "露",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0172",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "tisa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "氾濫する",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0173",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "xori",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "乾燥した風",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0174",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "goma",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "濃霧",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0175",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬodi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "樹皮",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0176",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "raɬa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "枝",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0177",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "bora",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "幹",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0178",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "jela",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "花",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0179",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "poma",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "実",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0180",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qori",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "根",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0181",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "jexo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "蔓",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0182",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "pexo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "殻を持つ軟体動物",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0183",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "meɬa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "苔",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0184",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬaro",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "草",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0185",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "bola",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "低木",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0186",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "mari",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "樹液",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0187",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "pimo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "種子",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0188",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬeqo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "甘い実",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0189",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬika",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "砂",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0190",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "mata",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "土",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0191",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "mona",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "洞窟の奥",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0192",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "pori",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "高地",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0193",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "roqo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "谷底",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0194",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "bima",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "霧雨",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0195",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qola",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "外洋",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0196",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qepi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "夜の冷気",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0197",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬoɬa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "日差し",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0198",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬira",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "雨季",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0199",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬema",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "季節風",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0200",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "semi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "清流",
+      "semantic_field_ja": "地形・天候・水・植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0201",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qoba",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "有蹄類",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0202",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "xeɬi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "大型肉食獣",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0203",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "bato",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "大型飛翔生物",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0204",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬiga",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "大蛇類",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0205",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬoqe",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "小鳥類",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0206",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "piko",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "淡水魚類",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0207",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬaxe",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "這う小動物",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0208",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬako",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "昆虫類",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0209",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qebo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "四足獣",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0210",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬaqo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "獲物の肉",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0211",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "moxe",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "角・牙",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0212",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬiqo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "獣脂",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0213",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "poja",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "銛",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0214",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "kade",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "漕ぐ",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0215",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬaʔo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "罠・落とし穴",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0216",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬili",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "刃",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0217",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "pide",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "網",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0218",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qaki",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "槍",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0219",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬego",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "棍棒",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0220",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬopo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "追跡",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0221",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qapa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "仕留める",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0222",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬena",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "解体する",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0223",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬoka",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "皮を剥ぐ",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0224",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qira",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "干す",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0225",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "taqe",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "燻す",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0226",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "pika",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "焼く",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0227",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "bika",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "煮る",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0228",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬaqa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "塩漬けする",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0229",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬade",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "釣り針",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0230",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "mena",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "餌",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0231",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬoba",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "狩猟集団",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0232",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬori",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "足跡",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0233",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬeka",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "巣",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0234",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qaka",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "触れること・接触面",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0235",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "mepa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "皮・獣皮",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0236",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬana",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "骨器",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0237",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qena",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "入江",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0238",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "moba",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "獲物",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0239",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬela",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "分け前",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0240",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qoko",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "保存食",
+      "semantic_field_ja": "動物・狩猟・漁労・調理",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0241",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qadi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "石斧",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0242",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "tepa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "木の皿",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0243",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "xomi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "編み籠",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0244",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "beʔo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "火起こし具",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0245",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬeʔa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "樹皮布",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0246",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "koʔo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "舟",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0247",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "naʔi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "壺・土器",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0248",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "meʔo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "紐・縄",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0249",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "piʔa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "針",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0250",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "doʔa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "屋根",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0251",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "soqi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "壁・囲い",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0252",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "raɬo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "柱",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0253",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "geʔa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "床・寝台",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0254",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "jibo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "衣服・腰布",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0255",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qemo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "帽子・頭巾",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0256",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "tiʔo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "履物",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0257",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬabo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "袋・背負い具",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0258",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "kepa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "刃の研ぎ石",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0259",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "bodi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "掘り棒",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0260",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "xaʔe",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "火床・炉",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0261",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "misa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "灰",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0262",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "neɬo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "炭",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0263",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "poqe",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "粘土",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0264",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "gila",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "木材",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0265",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "doʔi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "石材",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0266",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "saʔo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "骨材",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0267",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qoti",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "貝殻材",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0268",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬebi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "布・織物",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0269",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "pako",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "編む",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0270",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "jeqi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "削る",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0271",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "xada",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "磨く",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0272",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "moti",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "結ぶ",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0273",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "bela",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "縫う",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0274",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "kiso",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "切断具",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0275",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬaga",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "住居の入口",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0276",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qope",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "貯蔵庫",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0277",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "teʔi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "囲炉裏",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0278",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "naʔa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "集会所",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0279",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "geʔi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "物見台",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0280",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ripa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "橋・渡し",
+      "semantic_field_ja": "道具・素材・住居・衣服・工芸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0281",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qobi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "登る",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0282",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "tebo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "降りる",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0283",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "xano",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "泳ぐ",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0284",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "bida",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "跳ぶ",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0285",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬogi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "漂う",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0286",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "kebo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "立つ",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0287",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "noda",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "座る",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0288",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "mebi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "横たわる",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0289",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "palo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "掴む",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0290",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "deqo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "放す",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0291",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "soqa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "押す",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0292",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "raqi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "引く",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0293",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "gobi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "運ぶ",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0294",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "jema",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "投げる",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0295",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qelo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "拾う",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0296",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "tida",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "結ぶ・繋ぐ",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0297",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬado",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "解く",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0298",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "kexo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "岬・突き出る",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0299",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "boki",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "注ぐ",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0300",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "xado",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "満たす",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0301",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "miqo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "見る・見極める",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0302",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "neki",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "嗅ぐ",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0303",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "poji",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "味わう",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0304",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "gaqo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "触れる",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0305",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "dosi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "聞き分ける",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0306",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "saqi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "覚える",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0307",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qeba",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "忘れる",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0308",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "teɬo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "考える",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0309",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬibo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "知る",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0310",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "koda",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "企てる・つもりだ",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0311",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "bixo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "迷う",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0312",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "xepi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "疑う",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0313",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "naɬe",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "信じる",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0314",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "mexo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "夢見る",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0315",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "padi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "呼ぶ",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0316",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "deɬi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "誓う・約束する",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0317",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "soʔo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "答える",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0318",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "raqo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "尋ねる",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0319",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "goʔa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "叫ぶ",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0320",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "jebo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "告げる・語り伝える",
+      "semantic_field_ja": "移動・姿勢・操作・知覚・認知・発話",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0321",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qeta",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "親族集団",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0322",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "bemo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "客人・客",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0323",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "xoli",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "同盟",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0324",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬebo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "仲間",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0325",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "nado",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "長老",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0326",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "kopa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "負債・借り",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0327",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "gemi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "返礼期待贈与",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0328",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "taqo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "交換する",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0329",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "sedo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "分け与える",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0330",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "jola",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "奪う",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0331",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qimi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "掟・禁制",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0332",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "xabo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "聖なる場所",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0333",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬoda",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "儀式",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0334",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "peqo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "供物",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0335",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "badi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "葬送",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0336",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "mola",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "季節",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0337",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "keɬi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "祖霊",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0338",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "dori",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "年・周期",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0339",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "naqi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "夜明け",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0340",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "gexi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "黄昏",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0341",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "soba",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "十分・豊か",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0342",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "riqo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "不足",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0343",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "teli",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "半分",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0344",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qano",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "全部",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0345",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "pexi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "同じ",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0346",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬami",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "異なる",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0347",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "boɬa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "十分な富",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0348",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "xedi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "清い",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0349",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "kima",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "穢れた",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0350",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "gebo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "強い",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0351",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "noɬi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "弱い",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0352",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "jedi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "速い",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0353",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qase",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "遅い",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0354",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "daba",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "重い",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0355",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "somi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "軽い",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0356",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "raɬe",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "新しい",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0357",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "tiqo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "古い",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0358",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "beɬe",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "真実",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0359",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬino",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "虚偽",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0360",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "koqe",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "境界・終わり",
+      "semantic_field_ja": "社会・交換・儀礼・時間・数量・性質・抽象",
+      "status": "draft"
     }
   ]
 }

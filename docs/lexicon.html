@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>語彙対応表 ―― 第一語族 FAM-LOGOS-001 | PROJECT AB INITIO</title>
+<meta name="description" content="第一語族の祖語語根と、一次5枝における規則的反映の対応表。検索・分野絞り込み可能。">
+<style>
+  :root{--paper:#f6f1e7;--paper2:#efe6d4;--ink:#23201a;--muted:#5d5342;--accent:#7a2e2e;--accent2:#2e5a5a;--line:#cbbd9e;--card:#fffaf0}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;line-height:1.8}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px 80px}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 18px;z-index:10}
+  .skip:focus{left:12px;top:12px}
+  a{color:var(--accent2)}
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  header{padding:48px 0 24px;border-bottom:3px double var(--ink);text-align:center}
+  .kicker{letter-spacing:.35em;font-size:12px;color:var(--accent);text-transform:uppercase}
+  h1{font-size:clamp(28px,5vw,44px);margin:.25em 0 .1em}
+  .subtitle{color:var(--muted)}
+  nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:20px}
+  nav a{color:var(--ink);text-decoration:none;border:1px solid var(--line);padding:5px 14px;border-radius:999px;font-size:13px;background:var(--card)}
+  .controls{display:flex;flex-wrap:wrap;gap:16px;align-items:end;margin:28px 0 8px}
+  .controls label{display:block;font-size:13px;color:var(--muted);margin-bottom:4px}
+  input[type=search],select{font:inherit;padding:7px 12px;border:1px solid var(--line);border-radius:8px;background:#fff}
+  .count{color:var(--muted);font-size:14px}
+  .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+  table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:900px}
+  caption{text-align:left;padding:14px 16px;font-weight:600}
+  th,td{border-bottom:1px solid var(--line);padding:7px 12px;text-align:left;vertical-align:top}
+  thead th{background:var(--paper2);position:sticky;top:0}
+  tbody th{font-weight:400;color:var(--muted);font-size:12.5px;white-space:nowrap}
+  .ipa{font-family:"Charis SIL","Doulos SIL","Hiragino Mincho ProN",serif;white-space:nowrap}
+  footer{margin-top:48px;border-top:3px double var(--ink);padding-top:20px;font-size:13.5px;color:var(--muted);text-align:center}
+  @media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<div class="wrap">
+<header>
+  <div class="kicker">Project Ab Initio ― Logos</div>
+  <h1>語彙対応表</h1>
+  <div class="subtitle">第一語族 FAM-LOGOS-001 ―― 祖語 *ɬona の語根と一次5枝の反映（草案）</div>
+  <nav aria-label="サイト内案内">
+    <a href="index.html">言語地図</a>
+    <a href="lexicon.html" aria-current="page">語彙対応表</a>
+    <a href="https://github.com/emyeuchi/ab-initio-world/blob/main/data/roots-fam-logos-001.json">語根データ（JSON）</a>
+  
+    <a href="languages/lon.html">ɬon</a>
+    <a href="languages/suna.html">suna</a>
+    <a href="languages/lona-rena.html">ɬona-rena</a>
+    <a href="languages/lona-rena-pola.html">ɬona-rena pola</a>
+    <a href="languages/lona-rena-kona.html">ɬona-rena kona</a>
+    <a href="languages/rona.html">rona</a>
+    <a href="languages/lona-laka.html">lona-ɬaka</a>
+  </nav>
+</header>
+<main id="main">
+  <p>各行は祖語の語根ひとつと、五枝の音法則を例外なく適用した反映形である。借用・類推・語彙拡散による逸脱は、ここには含めず語の伝記として別に記録する。固有名詞はすべて暫定。</p>
+  <div class="controls">
+    <div>
+      <label for="q">語根・意味で検索</label>
+      <input type="search" id="q" placeholder="例：qaso、水、追跡" autocomplete="off">
+    </div>
+    <div>
+      <label for="field">意味分野</label>
+      <select id="field">
+        <option value="">すべての分野</option>
+        <option>身体・人称直示・親族・状態</option>
+        <option>自然・地形・動植物・食物・道具</option>
+        <option>行為・関係・性質・数量時間・否定疑問</option>
+        <option>身体・健康・人生段階・親族</option>
+        <option>地形・天候・水・植物</option>
+        <option>動物・狩猟・漁労・調理</option>
+        <option>道具・素材・住居・衣服・工芸</option>
+        <option>移動・姿勢・操作・知覚・認知・発話</option>
+        <option>社会・交換・儀礼・時間・数量・性質・抽象</option>
+      </select>
+    </div>
+    <p class="count" id="count" role="status" aria-live="polite"></p>
+  </div>
+  <div class="tablewrap">
+  <table id="lexicon">
+    <caption>祖語語根 360 件と一次5枝の反映形</caption>
+    <thead><tr>
+      <th scope="col">ID</th><th scope="col">祖語 *ɬona</th><th scope="col">核となる意味</th><th scope="col">意味分野</th>
+      <th scope="col">ɬon<br>高原岩壁枝</th><th scope="col">suna<br>河谷沖積枝</th>
+      <th scope="col">ɬona-rena<br>沿岸霧林枝</th><th scope="col">rona<br>乾燥草原枝</th>
+      <th scope="col">lona-ɬaka<br>密林湿地枝</th>
+    </tr></thead>
+    <tbody>
+<tr><th scope="row">ROOT-0001</th><td class="ipa"><strong>ʔeka</strong></td><td>掌</td><td>身体・人称直示・親族・状態</td><td class="ipa">ʔek</td><td class="ipa">ʔeka</td><td class="ipa">ʔeka</td><td class="ipa">ʔeka</td><td class="ipa">ʔega</td></tr>
+<tr><th scope="row">ROOT-0002</th><td class="ipa"><strong>qima</strong></td><td>頭</td><td>身体・人称直示・親族・状態</td><td class="ipa">qim</td><td class="ipa">qima</td><td class="ipa">kima</td><td class="ipa">qima</td><td class="ipa">qima</td></tr>
+<tr><th scope="row">ROOT-0003</th><td class="ipa"><strong>sota</strong></td><td>目・見る</td><td>身体・人称直示・親族・状態</td><td class="ipa">sot</td><td class="ipa">suta</td><td class="ipa">sota</td><td class="ipa">sota</td><td class="ipa">soda</td></tr>
+<tr><th scope="row">ROOT-0004</th><td class="ipa"><strong>neri</strong></td><td>耳・聞く</td><td>身体・人称直示・親族・状態</td><td class="ipa">ner</td><td class="ipa">neri</td><td class="ipa">neri</td><td class="ipa">neri</td><td class="ipa">neri</td></tr>
+<tr><th scope="row">ROOT-0005</th><td class="ipa"><strong>peko</strong></td><td>口</td><td>身体・人称直示・親族・状態</td><td class="ipa">pek</td><td class="ipa">peku</td><td class="ipa">peko</td><td class="ipa">poko</td><td class="ipa">pego</td></tr>
+<tr><th scope="row">ROOT-0006</th><td class="ipa"><strong>tima</strong></td><td>歯</td><td>身体・人称直示・親族・状態</td><td class="ipa">tim</td><td class="ipa">tima</td><td class="ipa">tima</td><td class="ipa">tima</td><td class="ipa">tima</td></tr>
+<tr><th scope="row">ROOT-0007</th><td class="ipa"><strong>ɬaki</strong></td><td>舌</td><td>身体・人称直示・親族・状態</td><td class="ipa">ɬak</td><td class="ipa">saki</td><td class="ipa">ɬaki</td><td class="ipa">raki</td><td class="ipa">lagi</td></tr>
+<tr><th scope="row">ROOT-0008</th><td class="ipa"><strong>xona</strong></td><td>鼻・匂う</td><td>身体・人称直示・親族・状態</td><td class="ipa">xon</td><td class="ipa">xuna</td><td class="ipa">xona</td><td class="ipa">hona</td><td class="ipa">xona</td></tr>
+<tr><th scope="row">ROOT-0009</th><td class="ipa"><strong>beɬa</strong></td><td>首</td><td>身体・人称直示・親族・状態</td><td class="ipa">beɬ</td><td class="ipa">besa</td><td class="ipa">beɬa</td><td class="ipa">bera</td><td class="ipa">bela</td></tr>
+<tr><th scope="row">ROOT-0010</th><td class="ipa"><strong>gora</strong></td><td>肩・背</td><td>身体・人称直示・親族・状態</td><td class="ipa">gor</td><td class="ipa">gura</td><td class="ipa">gora</td><td class="ipa">gora</td><td class="ipa">gora</td></tr>
+<tr><th scope="row">ROOT-0011</th><td class="ipa"><strong>dika</strong></td><td>腕・手</td><td>身体・人称直示・親族・状態</td><td class="ipa">dik</td><td class="ipa">dika</td><td class="ipa">dika</td><td class="ipa">dika</td><td class="ipa">diga</td></tr>
+<tr><th scope="row">ROOT-0012</th><td class="ipa"><strong>jora</strong></td><td>指</td><td>身体・人称直示・親族・状態</td><td class="ipa">jor</td><td class="ipa">jura</td><td class="ipa">jora</td><td class="ipa">jora</td><td class="ipa">jora</td></tr>
+<tr><th scope="row">ROOT-0013</th><td class="ipa"><strong>pota</strong></td><td>腹</td><td>身体・人称直示・親族・状態</td><td class="ipa">pot</td><td class="ipa">puta</td><td class="ipa">pota</td><td class="ipa">pota</td><td class="ipa">poda</td></tr>
+<tr><th scope="row">ROOT-0014</th><td class="ipa"><strong>qeɬi</strong></td><td>心臓・胸</td><td>身体・人称直示・親族・状態</td><td class="ipa">qeɬ</td><td class="ipa">qesi</td><td class="ipa">keɬi</td><td class="ipa">qeri</td><td class="ipa">qeli</td></tr>
+<tr><th scope="row">ROOT-0015</th><td class="ipa"><strong>mora</strong></td><td>血</td><td>身体・人称直示・親族・状態</td><td class="ipa">mor</td><td class="ipa">mura</td><td class="ipa">mora</td><td class="ipa">mora</td><td class="ipa">mora</td></tr>
+<tr><th scope="row">ROOT-0016</th><td class="ipa"><strong>kana</strong></td><td>骨</td><td>身体・人称直示・親族・状態</td><td class="ipa">kan</td><td class="ipa">kana</td><td class="ipa">kana</td><td class="ipa">kana</td><td class="ipa">kana</td></tr>
+<tr><th scope="row">ROOT-0017</th><td class="ipa"><strong>ɬepa</strong></td><td>皮膚</td><td>身体・人称直示・親族・状態</td><td class="ipa">ɬep</td><td class="ipa">sepa</td><td class="ipa">ɬepa</td><td class="ipa">repa</td><td class="ipa">leba</td></tr>
+<tr><th scope="row">ROOT-0018</th><td class="ipa"><strong>toɬa</strong></td><td>脚・足</td><td>身体・人称直示・親族・状態</td><td class="ipa">toɬ</td><td class="ipa">tusa</td><td class="ipa">toɬa</td><td class="ipa">tora</td><td class="ipa">tola</td></tr>
+<tr><th scope="row">ROOT-0019</th><td class="ipa"><strong>xiri</strong></td><td>毛・髪</td><td>身体・人称直示・親族・状態</td><td class="ipa">xir</td><td class="ipa">xiri</td><td class="ipa">xiri</td><td class="ipa">hiri</td><td class="ipa">xiri</td></tr>
+<tr><th scope="row">ROOT-0020</th><td class="ipa"><strong>beka</strong></td><td>息・呼吸</td><td>身体・人称直示・親族・状態</td><td class="ipa">bek</td><td class="ipa">beka</td><td class="ipa">beka</td><td class="ipa">beka</td><td class="ipa">bega</td></tr>
+<tr><th scope="row">ROOT-0021</th><td class="ipa"><strong>jaʔi</strong></td><td>自己・ここにいる者</td><td>身体・人称直示・親族・状態</td><td class="ipa">jaʔ</td><td class="ipa">jaʔi</td><td class="ipa">jaʔi</td><td class="ipa">jaʔi</td><td class="ipa">jaʔi</td></tr>
+<tr><th scope="row">ROOT-0022</th><td class="ipa"><strong>soʔa</strong></td><td>相手・そちらにいる者</td><td>身体・人称直示・親族・状態</td><td class="ipa">soʔ</td><td class="ipa">suʔa</td><td class="ipa">soʔa</td><td class="ipa">soʔa</td><td class="ipa">soʔa</td></tr>
+<tr><th scope="row">ROOT-0023</th><td class="ipa"><strong>keʔi</strong></td><td>遠方・あちらにいる者</td><td>身体・人称直示・親族・状態</td><td class="ipa">keʔ</td><td class="ipa">keʔi</td><td class="ipa">keʔi</td><td class="ipa">keʔi</td><td class="ipa">keʔi</td></tr>
+<tr><th scope="row">ROOT-0024</th><td class="ipa"><strong>tano</strong></td><td>近接・ここ</td><td>身体・人称直示・親族・状態</td><td class="ipa">tan</td><td class="ipa">tanu</td><td class="ipa">tano</td><td class="ipa">tono</td><td class="ipa">tano</td></tr>
+<tr><th scope="row">ROOT-0025</th><td class="ipa"><strong>ʔano</strong></td><td>誰か・何か</td><td>身体・人称直示・親族・状態</td><td class="ipa">ʔan</td><td class="ipa">ʔanu</td><td class="ipa">ʔano</td><td class="ipa">ʔono</td><td class="ipa">ʔano</td></tr>
+<tr><th scope="row">ROOT-0026</th><td class="ipa"><strong>xoma</strong></td><td>疑問の素材・何か分からぬもの</td><td>身体・人称直示・親族・状態</td><td class="ipa">xom</td><td class="ipa">xuma</td><td class="ipa">xoma</td><td class="ipa">homa</td><td class="ipa">xoma</td></tr>
+<tr><th scope="row">ROOT-0027</th><td class="ipa"><strong>nora</strong></td><td>親族・集団</td><td>身体・人称直示・親族・状態</td><td class="ipa">nor</td><td class="ipa">nura</td><td class="ipa">nora</td><td class="ipa">nora</td><td class="ipa">nora</td></tr>
+<tr><th scope="row">ROOT-0028</th><td class="ipa"><strong>maɬe</strong></td><td>母・養育者</td><td>身体・人称直示・親族・状態</td><td class="ipa">maɬ</td><td class="ipa">mase</td><td class="ipa">maɬe</td><td class="ipa">mare</td><td class="ipa">male</td></tr>
+<tr><th scope="row">ROOT-0029</th><td class="ipa"><strong>pabo</strong></td><td>父・保護者</td><td>身体・人称直示・親族・状態</td><td class="ipa">pab</td><td class="ipa">pabu</td><td class="ipa">pabo</td><td class="ipa">pobo</td><td class="ipa">pabo</td></tr>
+<tr><th scope="row">ROOT-0030</th><td class="ipa"><strong>tiɬa</strong></td><td>子・幼い者</td><td>身体・人称直示・親族・状態</td><td class="ipa">tiɬ</td><td class="ipa">tisa</td><td class="ipa">tiɬa</td><td class="ipa">tira</td><td class="ipa">tila</td></tr>
+<tr><th scope="row">ROOT-0031</th><td class="ipa"><strong>geʔo</strong></td><td>長老・年長者</td><td>身体・人称直示・親族・状態</td><td class="ipa">geʔ</td><td class="ipa">geʔu</td><td class="ipa">geʔo</td><td class="ipa">goʔo</td><td class="ipa">geʔo</td></tr>
+<tr><th scope="row">ROOT-0032</th><td class="ipa"><strong>ɬina</strong></td><td>伴侶・対の相手</td><td>身体・人称直示・親族・状態</td><td class="ipa">ɬin</td><td class="ipa">sina</td><td class="ipa">ɬina</td><td class="ipa">rina</td><td class="ipa">lina</td></tr>
+<tr><th scope="row">ROOT-0033</th><td class="ipa"><strong>kora</strong></td><td>客人・外来者</td><td>身体・人称直示・親族・状態</td><td class="ipa">kor</td><td class="ipa">kura</td><td class="ipa">kora</td><td class="ipa">kora</td><td class="ipa">kora</td></tr>
+<tr><th scope="row">ROOT-0034</th><td class="ipa"><strong>bobo</strong></td><td>震える・恐怖</td><td>身体・人称直示・親族・状態</td><td class="ipa">bob</td><td class="ipa">bubu</td><td class="ipa">bobo</td><td class="ipa">bobo</td><td class="ipa">bobo</td></tr>
+<tr><th scope="row">ROOT-0035</th><td class="ipa"><strong>sela</strong></td><td>眠る・横たわる</td><td>身体・人称直示・親族・状態</td><td class="ipa">sel</td><td class="ipa">sela</td><td class="ipa">sela</td><td class="ipa">sera</td><td class="ipa">sela</td></tr>
+<tr><th scope="row">ROOT-0036</th><td class="ipa"><strong>qani</strong></td><td>病む・痛む</td><td>身体・人称直示・親族・状態</td><td class="ipa">qan</td><td class="ipa">qani</td><td class="ipa">kani</td><td class="ipa">qani</td><td class="ipa">qani</td></tr>
+<tr><th scope="row">ROOT-0037</th><td class="ipa"><strong>doka</strong></td><td>死ぬ</td><td>身体・人称直示・親族・状態</td><td class="ipa">dok</td><td class="ipa">duka</td><td class="ipa">doka</td><td class="ipa">doka</td><td class="ipa">doga</td></tr>
+<tr><th scope="row">ROOT-0038</th><td class="ipa"><strong>ɬima</strong></td><td>生きる・息づく</td><td>身体・人称直示・親族・状態</td><td class="ipa">ɬim</td><td class="ipa">sima</td><td class="ipa">ɬima</td><td class="ipa">rima</td><td class="ipa">lima</td></tr>
+<tr><th scope="row">ROOT-0039</th><td class="ipa"><strong>xara</strong></td><td>笑う・喜ぶ</td><td>身体・人称直示・親族・状態</td><td class="ipa">xar</td><td class="ipa">xara</td><td class="ipa">xara</td><td class="ipa">hara</td><td class="ipa">xara</td></tr>
+<tr><th scope="row">ROOT-0040</th><td class="ipa"><strong>nesa</strong></td><td>泣く・悲しむ</td><td>身体・人称直示・親族・状態</td><td class="ipa">nes</td><td class="ipa">nesa</td><td class="ipa">nesa</td><td class="ipa">nesa</td><td class="ipa">neza</td></tr>
+<tr><th scope="row">ROOT-0041</th><td class="ipa"><strong>xepa</strong></td><td>火・熱い</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">xep</td><td class="ipa">xepa</td><td class="ipa">xepa</td><td class="ipa">hepa</td><td class="ipa">xeba</td></tr>
+<tr><th scope="row">ROOT-0042</th><td class="ipa"><strong>soɬa</strong></td><td>太陽・光</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">soɬ</td><td class="ipa">susa</td><td class="ipa">soɬa</td><td class="ipa">sora</td><td class="ipa">sola</td></tr>
+<tr><th scope="row">ROOT-0043</th><td class="ipa"><strong>qaso</strong></td><td>水・噛む・摂取する</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">qas</td><td class="ipa">qasu</td><td class="ipa">kaso</td><td class="ipa">qoso</td><td class="ipa">qazo</td></tr>
+<tr><th scope="row">ROOT-0044</th><td class="ipa"><strong>bira</strong></td><td>雨</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">bir</td><td class="ipa">bira</td><td class="ipa">bira</td><td class="ipa">bira</td><td class="ipa">bira</td></tr>
+<tr><th scope="row">ROOT-0045</th><td class="ipa"><strong>ɬemi</strong></td><td>流れる・川</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">ɬem</td><td class="ipa">semi</td><td class="ipa">ɬemi</td><td class="ipa">remi</td><td class="ipa">lemi</td></tr>
+<tr><th scope="row">ROOT-0046</th><td class="ipa"><strong>dema</strong></td><td>風</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">dem</td><td class="ipa">dema</td><td class="ipa">dema</td><td class="ipa">dema</td><td class="ipa">dema</td></tr>
+<tr><th scope="row">ROOT-0047</th><td class="ipa"><strong>pola</strong></td><td>空・上</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">pol</td><td class="ipa">pula</td><td class="ipa">pola</td><td class="ipa">pora</td><td class="ipa">pola</td></tr>
+<tr><th scope="row">ROOT-0048</th><td class="ipa"><strong>kepo</strong></td><td>闇・夜</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">kep</td><td class="ipa">kepu</td><td class="ipa">kepo</td><td class="ipa">kopo</td><td class="ipa">kebo</td></tr>
+<tr><th scope="row">ROOT-0049</th><td class="ipa"><strong>ɬora</strong></td><td>星・遠い光</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">ɬor</td><td class="ipa">sura</td><td class="ipa">ɬora</td><td class="ipa">rora</td><td class="ipa">lora</td></tr>
+<tr><th scope="row">ROOT-0050</th><td class="ipa"><strong>tora</strong></td><td>雷・大きな音</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">tor</td><td class="ipa">tura</td><td class="ipa">tora</td><td class="ipa">tora</td><td class="ipa">tora</td></tr>
+<tr><th scope="row">ROOT-0051</th><td class="ipa"><strong>pata</strong></td><td>平らな面・地面</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">pat</td><td class="ipa">pata</td><td class="ipa">pata</td><td class="ipa">pata</td><td class="ipa">pada</td></tr>
+<tr><th scope="row">ROOT-0052</th><td class="ipa"><strong>gori</strong></td><td>山・高み</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">gor</td><td class="ipa">guri</td><td class="ipa">gori</td><td class="ipa">gori</td><td class="ipa">gori</td></tr>
+<tr><th scope="row">ROOT-0053</th><td class="ipa"><strong>mana</strong></td><td>暗い穴・奥・洞窟</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">man</td><td class="ipa">mana</td><td class="ipa">mana</td><td class="ipa">mana</td><td class="ipa">mana</td></tr>
+<tr><th scope="row">ROOT-0054</th><td class="ipa"><strong>doqo</strong></td><td>谷・窪み</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">doq</td><td class="ipa">duqu</td><td class="ipa">doko</td><td class="ipa">doqo</td><td class="ipa">dogo</td></tr>
+<tr><th scope="row">ROOT-0055</th><td class="ipa"><strong>qeɬa</strong></td><td>崖・境界</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">qeɬ</td><td class="ipa">qesa</td><td class="ipa">keɬa</td><td class="ipa">qera</td><td class="ipa">qela</td></tr>
+<tr><th scope="row">ROOT-0056</th><td class="ipa"><strong>rena</strong></td><td>岸・縁</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">ren</td><td class="ipa">rena</td><td class="ipa">rena</td><td class="ipa">rena</td><td class="ipa">rena</td></tr>
+<tr><th scope="row">ROOT-0057</th><td class="ipa"><strong>ɬaka</strong></td><td>森・木立</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">ɬak</td><td class="ipa">saka</td><td class="ipa">ɬaka</td><td class="ipa">raka</td><td class="ipa">laga</td></tr>
+<tr><th scope="row">ROOT-0058</th><td class="ipa"><strong>kolo</strong></td><td>転がる・移動する</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">kol</td><td class="ipa">kulu</td><td class="ipa">kolo</td><td class="ipa">koro</td><td class="ipa">kolo</td></tr>
+<tr><th scope="row">ROOT-0059</th><td class="ipa"><strong>momo</strong></td><td>丸い塊・果実様のもの・痕跡</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">mom</td><td class="ipa">mumu</td><td class="ipa">momo</td><td class="ipa">momo</td><td class="ipa">momo</td></tr>
+<tr><th scope="row">ROOT-0060</th><td class="ipa"><strong>rabo</strong></td><td>樹木</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">rab</td><td class="ipa">rabu</td><td class="ipa">rabo</td><td class="ipa">robo</td><td class="ipa">rabo</td></tr>
+<tr><th scope="row">ROOT-0061</th><td class="ipa"><strong>ɬeɬa</strong></td><td>葉・薄いもの</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">ɬeɬ</td><td class="ipa">sesa</td><td class="ipa">ɬeɬa</td><td class="ipa">rera</td><td class="ipa">lela</td></tr>
+<tr><th scope="row">ROOT-0062</th><td class="ipa"><strong>qora</strong></td><td>根・下部</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">qor</td><td class="ipa">qura</td><td class="ipa">kora</td><td class="ipa">qora</td><td class="ipa">qora</td></tr>
+<tr><th scope="row">ROOT-0063</th><td class="ipa"><strong>ɬimo</strong></td><td>種・核</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">ɬim</td><td class="ipa">simu</td><td class="ipa">ɬimo</td><td class="ipa">rimo</td><td class="ipa">limo</td></tr>
+<tr><th scope="row">ROOT-0064</th><td class="ipa"><strong>beɬo</strong></td><td>獣・四足のもの</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">beɬ</td><td class="ipa">besu</td><td class="ipa">beɬo</td><td class="ipa">boro</td><td class="ipa">belo</td></tr>
+<tr><th scope="row">ROOT-0065</th><td class="ipa"><strong>toqe</strong></td><td>鳥様のもの・飛ぶもの</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">toq</td><td class="ipa">tuqe</td><td class="ipa">toke</td><td class="ipa">toqe</td><td class="ipa">toge</td></tr>
+<tr><th scope="row">ROOT-0066</th><td class="ipa"><strong>ɬiko</strong></td><td>魚様のもの・泳ぐもの</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">ɬik</td><td class="ipa">siku</td><td class="ipa">ɬiko</td><td class="ipa">riko</td><td class="ipa">ligo</td></tr>
+<tr><th scope="row">ROOT-0067</th><td class="ipa"><strong>gaxe</strong></td><td>蛇様のもの・這うもの</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">gax</td><td class="ipa">gaxe</td><td class="ipa">gaxe</td><td class="ipa">gaxe</td><td class="ipa">gaxe</td></tr>
+<tr><th scope="row">ROOT-0068</th><td class="ipa"><strong>xako</strong></td><td>虫様のもの・小さい生き物</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">xak</td><td class="ipa">xaku</td><td class="ipa">xako</td><td class="ipa">hoko</td><td class="ipa">xago</td></tr>
+<tr><th scope="row">ROOT-0069</th><td class="ipa"><strong>saqo</strong></td><td>肉・獲物の可食部</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">saq</td><td class="ipa">saqu</td><td class="ipa">sako</td><td class="ipa">soqo</td><td class="ipa">sago</td></tr>
+<tr><th scope="row">ROOT-0070</th><td class="ipa"><strong>niqo</strong></td><td>脂肪・油</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">niq</td><td class="ipa">niqu</td><td class="ipa">niko</td><td class="ipa">niqo</td><td class="ipa">nigo</td></tr>
+<tr><th scope="row">ROOT-0071</th><td class="ipa"><strong>tola</strong></td><td>焼く・調理する</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">tol</td><td class="ipa">tula</td><td class="ipa">tola</td><td class="ipa">tora</td><td class="ipa">tola</td></tr>
+<tr><th scope="row">ROOT-0072</th><td class="ipa"><strong>saro</strong></td><td>塩味・保存する</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">sar</td><td class="ipa">saru</td><td class="ipa">saro</td><td class="ipa">soro</td><td class="ipa">saro</td></tr>
+<tr><th scope="row">ROOT-0073</th><td class="ipa"><strong>qeɬo</strong></td><td>甘い・熟した</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">qeɬ</td><td class="ipa">qesu</td><td class="ipa">keɬo</td><td class="ipa">qoro</td><td class="ipa">qelo</td></tr>
+<tr><th scope="row">ROOT-0074</th><td class="ipa"><strong>kaɬa</strong></td><td>石・硬い</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">kaɬ</td><td class="ipa">kasa</td><td class="ipa">kaɬa</td><td class="ipa">kara</td><td class="ipa">kala</td></tr>
+<tr><th scope="row">ROOT-0075</th><td class="ipa"><strong>taki</strong></td><td>尖ったもの・刺す・叩く・作る</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">tak</td><td class="ipa">taki</td><td class="ipa">taki</td><td class="ipa">taki</td><td class="ipa">tagi</td></tr>
+<tr><th scope="row">ROOT-0076</th><td class="ipa"><strong>bego</strong></td><td>打つ道具・棍棒</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">beg</td><td class="ipa">begu</td><td class="ipa">bego</td><td class="ipa">bogo</td><td class="ipa">bego</td></tr>
+<tr><th scope="row">ROOT-0077</th><td class="ipa"><strong>sili</strong></td><td>細い筋・切る・道</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">sil</td><td class="ipa">sili</td><td class="ipa">sili</td><td class="ipa">siri</td><td class="ipa">sili</td></tr>
+<tr><th scope="row">ROOT-0078</th><td class="ipa"><strong>nari</strong></td><td>紐・結ぶもの</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">nar</td><td class="ipa">nari</td><td class="ipa">nari</td><td class="ipa">nari</td><td class="ipa">nari</td></tr>
+<tr><th scope="row">ROOT-0079</th><td class="ipa"><strong>poto</strong></td><td>器・容器</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">pot</td><td class="ipa">putu</td><td class="ipa">poto</td><td class="ipa">poto</td><td class="ipa">podo</td></tr>
+<tr><th scope="row">ROOT-0080</th><td class="ipa"><strong>ɬano</strong></td><td>住処・囲い</td><td>自然・地形・動植物・食物・道具</td><td class="ipa">ɬan</td><td class="ipa">sanu</td><td class="ipa">ɬano</td><td class="ipa">rono</td><td class="ipa">lano</td></tr>
+<tr><th scope="row">ROOT-0081</th><td class="ipa"><strong>ɬapo</strong></td><td>探す・追跡する</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">ɬap</td><td class="ipa">sapu</td><td class="ipa">ɬapo</td><td class="ipa">ropo</td><td class="ipa">labo</td></tr>
+<tr><th scope="row">ROOT-0082</th><td class="ipa"><strong>beɬi</strong></td><td>行く</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">beɬ</td><td class="ipa">besi</td><td class="ipa">beɬi</td><td class="ipa">beri</td><td class="ipa">beli</td></tr>
+<tr><th scope="row">ROOT-0083</th><td class="ipa"><strong>jena</strong></td><td>来る</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">jen</td><td class="ipa">jena</td><td class="ipa">jena</td><td class="ipa">jena</td><td class="ipa">jena</td></tr>
+<tr><th scope="row">ROOT-0084</th><td class="ipa"><strong>dola</strong></td><td>与える</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">dol</td><td class="ipa">dula</td><td class="ipa">dola</td><td class="ipa">dora</td><td class="ipa">dola</td></tr>
+<tr><th scope="row">ROOT-0085</th><td class="ipa"><strong>qepa</strong></td><td>取る・掴む</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">qep</td><td class="ipa">qepa</td><td class="ipa">kepa</td><td class="ipa">qepa</td><td class="ipa">qeba</td></tr>
+<tr><th scope="row">ROOT-0086</th><td class="ipa"><strong>bena</strong></td><td>持つ・運ぶ</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">ben</td><td class="ipa">bena</td><td class="ipa">bena</td><td class="ipa">bena</td><td class="ipa">bena</td></tr>
+<tr><th scope="row">ROOT-0087</th><td class="ipa"><strong>goka</strong></td><td>壊す</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">gok</td><td class="ipa">guka</td><td class="ipa">goka</td><td class="ipa">goka</td><td class="ipa">goga</td></tr>
+<tr><th scope="row">ROOT-0088</th><td class="ipa"><strong>pira</strong></td><td>開ける</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">pir</td><td class="ipa">pira</td><td class="ipa">pira</td><td class="ipa">pira</td><td class="ipa">pira</td></tr>
+<tr><th scope="row">ROOT-0089</th><td class="ipa"><strong>mika</strong></td><td>閉じる</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">mik</td><td class="ipa">mika</td><td class="ipa">mika</td><td class="ipa">mika</td><td class="ipa">miga</td></tr>
+<tr><th scope="row">ROOT-0090</th><td class="ipa"><strong>sika</strong></td><td>傷つける</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">sik</td><td class="ipa">sika</td><td class="ipa">sika</td><td class="ipa">sika</td><td class="ipa">siga</td></tr>
+<tr><th scope="row">ROOT-0091</th><td class="ipa"><strong>raqa</strong></td><td>殺す・仕留める</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">raq</td><td class="ipa">raqa</td><td class="ipa">raka</td><td class="ipa">raqa</td><td class="ipa">raga</td></tr>
+<tr><th scope="row">ROOT-0092</th><td class="ipa"><strong>sena</strong></td><td>見つける</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">sen</td><td class="ipa">sena</td><td class="ipa">sena</td><td class="ipa">sena</td><td class="ipa">sena</td></tr>
+<tr><th scope="row">ROOT-0093</th><td class="ipa"><strong>ɬona</strong></td><td>話す・呼ぶ</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">ɬon</td><td class="ipa">suna</td><td class="ipa">ɬona</td><td class="ipa">rona</td><td class="ipa">lona</td></tr>
+<tr><th scope="row">ROOT-0094</th><td class="ipa"><strong>ɬeri</strong></td><td>聞く・従う</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">ɬer</td><td class="ipa">seri</td><td class="ipa">ɬeri</td><td class="ipa">reri</td><td class="ipa">leri</td></tr>
+<tr><th scope="row">ROOT-0095</th><td class="ipa"><strong>rika</strong></td><td>境界線・境目</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">rik</td><td class="ipa">rika</td><td class="ipa">rika</td><td class="ipa">rika</td><td class="ipa">riga</td></tr>
+<tr><th scope="row">ROOT-0096</th><td class="ipa"><strong>taka</strong></td><td>接触・触れる</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">tak</td><td class="ipa">taka</td><td class="ipa">taka</td><td class="ipa">taka</td><td class="ipa">taga</td></tr>
+<tr><th scope="row">ROOT-0097</th><td class="ipa"><strong>peka</strong></td><td>分離する・離れる</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">pek</td><td class="ipa">peka</td><td class="ipa">peka</td><td class="ipa">peka</td><td class="ipa">pega</td></tr>
+<tr><th scope="row">ROOT-0098</th><td class="ipa"><strong>naba</strong></td><td>結合する・結ぶ</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">nab</td><td class="ipa">naba</td><td class="ipa">naba</td><td class="ipa">naba</td><td class="ipa">naba</td></tr>
+<tr><th scope="row">ROOT-0099</th><td class="ipa"><strong>qona</strong></td><td>内部・内側</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">qon</td><td class="ipa">quna</td><td class="ipa">kona</td><td class="ipa">qona</td><td class="ipa">qona</td></tr>
+<tr><th scope="row">ROOT-0100</th><td class="ipa"><strong>pora</strong></td><td>外部・外側</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">por</td><td class="ipa">pura</td><td class="ipa">pora</td><td class="ipa">pora</td><td class="ipa">pora</td></tr>
+<tr><th scope="row">ROOT-0101</th><td class="ipa"><strong>mela</strong></td><td>変化する・変わる</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">mel</td><td class="ipa">mela</td><td class="ipa">mela</td><td class="ipa">mera</td><td class="ipa">mela</td></tr>
+<tr><th scope="row">ROOT-0102</th><td class="ipa"><strong>ɬoko</strong></td><td>戻る・再帰する</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">ɬok</td><td class="ipa">suku</td><td class="ipa">ɬoko</td><td class="ipa">roko</td><td class="ipa">logo</td></tr>
+<tr><th scope="row">ROOT-0103</th><td class="ipa"><strong>gaba</strong></td><td>大きい</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">gab</td><td class="ipa">gaba</td><td class="ipa">gaba</td><td class="ipa">gaba</td><td class="ipa">gaba</td></tr>
+<tr><th scope="row">ROOT-0104</th><td class="ipa"><strong>misi</strong></td><td>小さい</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">mis</td><td class="ipa">misi</td><td class="ipa">misi</td><td class="ipa">misi</td><td class="ipa">mizi</td></tr>
+<tr><th scope="row">ROOT-0105</th><td class="ipa"><strong>najo</strong></td><td>今・新しい</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">naj</td><td class="ipa">naju</td><td class="ipa">najo</td><td class="ipa">nojo</td><td class="ipa">najo</td></tr>
+<tr><th scope="row">ROOT-0106</th><td class="ipa"><strong>sope</strong></td><td>前・古い・先行する</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">sop</td><td class="ipa">supe</td><td class="ipa">sope</td><td class="ipa">sope</td><td class="ipa">sobe</td></tr>
+<tr><th scope="row">ROOT-0107</th><td class="ipa"><strong>gela</strong></td><td>後・未来</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">gel</td><td class="ipa">gela</td><td class="ipa">gela</td><td class="ipa">gera</td><td class="ipa">gela</td></tr>
+<tr><th scope="row">ROOT-0108</th><td class="ipa"><strong>sani</strong></td><td>良い</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">san</td><td class="ipa">sani</td><td class="ipa">sani</td><td class="ipa">sani</td><td class="ipa">sani</td></tr>
+<tr><th scope="row">ROOT-0109</th><td class="ipa"><strong>xani</strong></td><td>悪い</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">xan</td><td class="ipa">xani</td><td class="ipa">xani</td><td class="ipa">hani</td><td class="ipa">xani</td></tr>
+<tr><th scope="row">ROOT-0110</th><td class="ipa"><strong>pina</strong></td><td>一・単独</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">pin</td><td class="ipa">pina</td><td class="ipa">pina</td><td class="ipa">pina</td><td class="ipa">pina</td></tr>
+<tr><th scope="row">ROOT-0111</th><td class="ipa"><strong>tibo</strong></td><td>二・対</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">tib</td><td class="ipa">tibu</td><td class="ipa">tibo</td><td class="ipa">tibo</td><td class="ipa">tibo</td></tr>
+<tr><th scope="row">ROOT-0112</th><td class="ipa"><strong>koɬa</strong></td><td>三・少数</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">koɬ</td><td class="ipa">kusa</td><td class="ipa">koɬa</td><td class="ipa">kora</td><td class="ipa">kola</td></tr>
+<tr><th scope="row">ROOT-0113</th><td class="ipa"><strong>baro</strong></td><td>多い・群れ</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">bar</td><td class="ipa">baru</td><td class="ipa">baro</td><td class="ipa">boro</td><td class="ipa">baro</td></tr>
+<tr><th scope="row">ROOT-0114</th><td class="ipa"><strong>qemi</strong></td><td>少ない・欠ける</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">qem</td><td class="ipa">qemi</td><td class="ipa">kemi</td><td class="ipa">qemi</td><td class="ipa">qemi</td></tr>
+<tr><th scope="row">ROOT-0115</th><td class="ipa"><strong>ɬaba</strong></td><td>全て・全体</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">ɬab</td><td class="ipa">saba</td><td class="ipa">ɬaba</td><td class="ipa">raba</td><td class="ipa">laba</td></tr>
+<tr><th scope="row">ROOT-0116</th><td class="ipa"><strong>pita</strong></td><td>一部・欠片</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">pit</td><td class="ipa">pita</td><td class="ipa">pita</td><td class="ipa">pita</td><td class="ipa">pida</td></tr>
+<tr><th scope="row">ROOT-0117</th><td class="ipa"><strong>qomo</strong></td><td>幾つ（数量疑問）</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">qom</td><td class="ipa">qumu</td><td class="ipa">komo</td><td class="ipa">qomo</td><td class="ipa">qomo</td></tr>
+<tr><th scope="row">ROOT-0118</th><td class="ipa"><strong>ʔaʔa</strong></td><td>否定・ない</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">ʔaʔ</td><td class="ipa">ʔaʔa</td><td class="ipa">ʔaʔa</td><td class="ipa">ʔaʔa</td><td class="ipa">ʔaʔa</td></tr>
+<tr><th scope="row">ROOT-0119</th><td class="ipa"><strong>leʔi</strong></td><td>願望・欲する</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">leʔ</td><td class="ipa">leʔi</td><td class="ipa">leʔi</td><td class="ipa">reʔi</td><td class="ipa">leʔi</td></tr>
+<tr><th scope="row">ROOT-0120</th><td class="ipa"><strong>xomo</strong></td><td>何・どこ（疑問）</td><td>行為・関係・性質・数量時間・否定疑問</td><td class="ipa">xom</td><td class="ipa">xumu</td><td class="ipa">xomo</td><td class="ipa">homo</td><td class="ipa">xomo</td></tr>
+<tr><th scope="row">ROOT-0121</th><td class="ipa"><strong>bati</strong></td><td>肘・関節</td><td>身体・健康・人生段階・親族</td><td class="ipa">bat</td><td class="ipa">bati</td><td class="ipa">bati</td><td class="ipa">bati</td><td class="ipa">badi</td></tr>
+<tr><th scope="row">ROOT-0122</th><td class="ipa"><strong>qedo</strong></td><td>膝</td><td>身体・健康・人生段階・親族</td><td class="ipa">qed</td><td class="ipa">qedu</td><td class="ipa">kedo</td><td class="ipa">qodo</td><td class="ipa">qedo</td></tr>
+<tr><th scope="row">ROOT-0123</th><td class="ipa"><strong>ɬopa</strong></td><td>爪</td><td>身体・健康・人生段階・親族</td><td class="ipa">ɬop</td><td class="ipa">supa</td><td class="ipa">ɬopa</td><td class="ipa">ropa</td><td class="ipa">loba</td></tr>
+<tr><th scope="row">ROOT-0124</th><td class="ipa"><strong>mego</strong></td><td>筋肉</td><td>身体・健康・人生段階・親族</td><td class="ipa">meg</td><td class="ipa">megu</td><td class="ipa">mego</td><td class="ipa">mogo</td><td class="ipa">mego</td></tr>
+<tr><th scope="row">ROOT-0125</th><td class="ipa"><strong>pida</strong></td><td>脂肪層・皮下</td><td>身体・健康・人生段階・親族</td><td class="ipa">pid</td><td class="ipa">pida</td><td class="ipa">pida</td><td class="ipa">pida</td><td class="ipa">pida</td></tr>
+<tr><th scope="row">ROOT-0126</th><td class="ipa"><strong>xalo</strong></td><td>汗</td><td>身体・健康・人生段階・親族</td><td class="ipa">xal</td><td class="ipa">xalu</td><td class="ipa">xalo</td><td class="ipa">horo</td><td class="ipa">xalo</td></tr>
+<tr><th scope="row">ROOT-0127</th><td class="ipa"><strong>nobi</strong></td><td>涙</td><td>身体・健康・人生段階・親族</td><td class="ipa">nob</td><td class="ipa">nubi</td><td class="ipa">nobi</td><td class="ipa">nobi</td><td class="ipa">nobi</td></tr>
+<tr><th scope="row">ROOT-0128</th><td class="ipa"><strong>seda</strong></td><td>唾液</td><td>身体・健康・人生段階・親族</td><td class="ipa">sed</td><td class="ipa">seda</td><td class="ipa">seda</td><td class="ipa">seda</td><td class="ipa">seda</td></tr>
+<tr><th scope="row">ROOT-0129</th><td class="ipa"><strong>kepi</strong></td><td>身を屈める・休む</td><td>身体・健康・人生段階・親族</td><td class="ipa">kep</td><td class="ipa">kepi</td><td class="ipa">kepi</td><td class="ipa">kepi</td><td class="ipa">kebi</td></tr>
+<tr><th scope="row">ROOT-0130</th><td class="ipa"><strong>roqa</strong></td><td>老いる</td><td>身体・健康・人生段階・親族</td><td class="ipa">roq</td><td class="ipa">ruqa</td><td class="ipa">roka</td><td class="ipa">roqa</td><td class="ipa">roga</td></tr>
+<tr><th scope="row">ROOT-0131</th><td class="ipa"><strong>jeda</strong></td><td>生まれる</td><td>身体・健康・人生段階・親族</td><td class="ipa">jed</td><td class="ipa">jeda</td><td class="ipa">jeda</td><td class="ipa">jeda</td><td class="ipa">jeda</td></tr>
+<tr><th scope="row">ROOT-0132</th><td class="ipa"><strong>geɬa</strong></td><td>授乳する</td><td>身体・健康・人生段階・親族</td><td class="ipa">geɬ</td><td class="ipa">gesa</td><td class="ipa">geɬa</td><td class="ipa">gera</td><td class="ipa">gela</td></tr>
+<tr><th scope="row">ROOT-0133</th><td class="ipa"><strong>dopa</strong></td><td>妊娠する</td><td>身体・健康・人生段階・親族</td><td class="ipa">dop</td><td class="ipa">dupa</td><td class="ipa">dopa</td><td class="ipa">dopa</td><td class="ipa">doba</td></tr>
+<tr><th scope="row">ROOT-0134</th><td class="ipa"><strong>tixo</strong></td><td>傷</td><td>身体・健康・人生段階・親族</td><td class="ipa">tix</td><td class="ipa">tixu</td><td class="ipa">tixo</td><td class="ipa">tixo</td><td class="ipa">tixo</td></tr>
+<tr><th scope="row">ROOT-0135</th><td class="ipa"><strong>qabi</strong></td><td>腫れる</td><td>身体・健康・人生段階・親族</td><td class="ipa">qab</td><td class="ipa">qabi</td><td class="ipa">kabi</td><td class="ipa">qabi</td><td class="ipa">qabi</td></tr>
+<tr><th scope="row">ROOT-0136</th><td class="ipa"><strong>ɬedo</strong></td><td>膿・炎症</td><td>身体・健康・人生段階・親族</td><td class="ipa">ɬed</td><td class="ipa">sedu</td><td class="ipa">ɬedo</td><td class="ipa">rodo</td><td class="ipa">ledo</td></tr>
+<tr><th scope="row">ROOT-0137</th><td class="ipa"><strong>moxa</strong></td><td>熱・発熱</td><td>身体・健康・人生段階・親族</td><td class="ipa">mox</td><td class="ipa">muxa</td><td class="ipa">moxa</td><td class="ipa">moxa</td><td class="ipa">moxa</td></tr>
+<tr><th scope="row">ROOT-0138</th><td class="ipa"><strong>pelo</strong></td><td>震え・悪寒</td><td>身体・健康・人生段階・親族</td><td class="ipa">pel</td><td class="ipa">pelu</td><td class="ipa">pelo</td><td class="ipa">poro</td><td class="ipa">pelo</td></tr>
+<tr><th scope="row">ROOT-0139</th><td class="ipa"><strong>kida</strong></td><td>咳</td><td>身体・健康・人生段階・親族</td><td class="ipa">kid</td><td class="ipa">kida</td><td class="ipa">kida</td><td class="ipa">kida</td><td class="ipa">kida</td></tr>
+<tr><th scope="row">ROOT-0140</th><td class="ipa"><strong>bexo</strong></td><td>嘔吐する</td><td>身体・健康・人生段階・親族</td><td class="ipa">bex</td><td class="ipa">bexu</td><td class="ipa">bexo</td><td class="ipa">boxo</td><td class="ipa">bexo</td></tr>
+<tr><th scope="row">ROOT-0141</th><td class="ipa"><strong>naro</strong></td><td>回復する・治る</td><td>身体・健康・人生段階・親族</td><td class="ipa">nar</td><td class="ipa">naru</td><td class="ipa">naro</td><td class="ipa">noro</td><td class="ipa">naro</td></tr>
+<tr><th scope="row">ROOT-0142</th><td class="ipa"><strong>sopi</strong></td><td>若者</td><td>身体・健康・人生段階・親族</td><td class="ipa">sop</td><td class="ipa">supi</td><td class="ipa">sopi</td><td class="ipa">sopi</td><td class="ipa">sobi</td></tr>
+<tr><th scope="row">ROOT-0143</th><td class="ipa"><strong>gema</strong></td><td>成人</td><td>身体・健康・人生段階・親族</td><td class="ipa">gem</td><td class="ipa">gema</td><td class="ipa">gema</td><td class="ipa">gema</td><td class="ipa">gema</td></tr>
+<tr><th scope="row">ROOT-0144</th><td class="ipa"><strong>raxi</strong></td><td>老人</td><td>身体・健康・人生段階・親族</td><td class="ipa">rax</td><td class="ipa">raxi</td><td class="ipa">raxi</td><td class="ipa">raxi</td><td class="ipa">raxi</td></tr>
+<tr><th scope="row">ROOT-0145</th><td class="ipa"><strong>jolo</strong></td><td>乳児</td><td>身体・健康・人生段階・親族</td><td class="ipa">jol</td><td class="ipa">julu</td><td class="ipa">jolo</td><td class="ipa">joro</td><td class="ipa">jolo</td></tr>
+<tr><th scope="row">ROOT-0146</th><td class="ipa"><strong>deqa</strong></td><td>少年・少女</td><td>身体・健康・人生段階・親族</td><td class="ipa">deq</td><td class="ipa">deqa</td><td class="ipa">deka</td><td class="ipa">deqa</td><td class="ipa">dega</td></tr>
+<tr><th scope="row">ROOT-0147</th><td class="ipa"><strong>poɬi</strong></td><td>兄・姉</td><td>身体・健康・人生段階・親族</td><td class="ipa">poɬ</td><td class="ipa">pusi</td><td class="ipa">poɬi</td><td class="ipa">pori</td><td class="ipa">poli</td></tr>
+<tr><th scope="row">ROOT-0148</th><td class="ipa"><strong>neka</strong></td><td>弟・妹</td><td>身体・健康・人生段階・親族</td><td class="ipa">nek</td><td class="ipa">neka</td><td class="ipa">neka</td><td class="ipa">neka</td><td class="ipa">nega</td></tr>
+<tr><th scope="row">ROOT-0149</th><td class="ipa"><strong>ɬari</strong></td><td>祖父母</td><td>身体・健康・人生段階・親族</td><td class="ipa">ɬar</td><td class="ipa">sari</td><td class="ipa">ɬari</td><td class="ipa">rari</td><td class="ipa">lari</td></tr>
+<tr><th scope="row">ROOT-0150</th><td class="ipa"><strong>boda</strong></td><td>孫</td><td>身体・健康・人生段階・親族</td><td class="ipa">bod</td><td class="ipa">buda</td><td class="ipa">boda</td><td class="ipa">boda</td><td class="ipa">boda</td></tr>
+<tr><th scope="row">ROOT-0151</th><td class="ipa"><strong>qimo</strong></td><td>おじ・おば</td><td>身体・健康・人生段階・親族</td><td class="ipa">qim</td><td class="ipa">qimu</td><td class="ipa">kimo</td><td class="ipa">qimo</td><td class="ipa">qimo</td></tr>
+<tr><th scope="row">ROOT-0152</th><td class="ipa"><strong>xape</strong></td><td>いとこ</td><td>身体・健康・人生段階・親族</td><td class="ipa">xap</td><td class="ipa">xape</td><td class="ipa">xape</td><td class="ipa">hape</td><td class="ipa">xabe</td></tr>
+<tr><th scope="row">ROOT-0153</th><td class="ipa"><strong>gilo</strong></td><td>義理の親族</td><td>身体・健康・人生段階・親族</td><td class="ipa">gil</td><td class="ipa">gilu</td><td class="ipa">gilo</td><td class="ipa">giro</td><td class="ipa">gilo</td></tr>
+<tr><th scope="row">ROOT-0154</th><td class="ipa"><strong>maqo</strong></td><td>未亡人・やもめ</td><td>身体・健康・人生段階・親族</td><td class="ipa">maq</td><td class="ipa">maqu</td><td class="ipa">mako</td><td class="ipa">moqo</td><td class="ipa">mago</td></tr>
+<tr><th scope="row">ROOT-0155</th><td class="ipa"><strong>peli</strong></td><td>孤児</td><td>身体・健康・人生段階・親族</td><td class="ipa">pel</td><td class="ipa">peli</td><td class="ipa">peli</td><td class="ipa">peri</td><td class="ipa">peli</td></tr>
+<tr><th scope="row">ROOT-0156</th><td class="ipa"><strong>kado</strong></td><td>双子</td><td>身体・健康・人生段階・親族</td><td class="ipa">kad</td><td class="ipa">kadu</td><td class="ipa">kado</td><td class="ipa">kodo</td><td class="ipa">kado</td></tr>
+<tr><th scope="row">ROOT-0157</th><td class="ipa"><strong>ɬeba</strong></td><td>血縁・血のつながり</td><td>身体・健康・人生段階・親族</td><td class="ipa">ɬeb</td><td class="ipa">seba</td><td class="ipa">ɬeba</td><td class="ipa">reba</td><td class="ipa">leba</td></tr>
+<tr><th scope="row">ROOT-0158</th><td class="ipa"><strong>roba</strong></td><td>養子・引き取った子</td><td>身体・健康・人生段階・親族</td><td class="ipa">rob</td><td class="ipa">ruba</td><td class="ipa">roba</td><td class="ipa">roba</td><td class="ipa">roba</td></tr>
+<tr><th scope="row">ROOT-0159</th><td class="ipa"><strong>jemi</strong></td><td>名付け親・後見人</td><td>身体・健康・人生段階・親族</td><td class="ipa">jem</td><td class="ipa">jemi</td><td class="ipa">jemi</td><td class="ipa">jemi</td><td class="ipa">jemi</td></tr>
+<tr><th scope="row">ROOT-0160</th><td class="ipa"><strong>daɬo</strong></td><td>死者・祖先</td><td>身体・健康・人生段階・親族</td><td class="ipa">daɬ</td><td class="ipa">dasu</td><td class="ipa">daɬo</td><td class="ipa">doro</td><td class="ipa">dalo</td></tr>
+<tr><th scope="row">ROOT-0161</th><td class="ipa"><strong>qaba</strong></td><td>断崖・岩壁</td><td>地形・天候・水・植物</td><td class="ipa">qab</td><td class="ipa">qaba</td><td class="ipa">kaba</td><td class="ipa">qaba</td><td class="ipa">qaba</td></tr>
+<tr><th scope="row">ROOT-0162</th><td class="ipa"><strong>tego</strong></td><td>尾根</td><td>地形・天候・水・植物</td><td class="ipa">teg</td><td class="ipa">tegu</td><td class="ipa">tego</td><td class="ipa">togo</td><td class="ipa">tego</td></tr>
+<tr><th scope="row">ROOT-0163</th><td class="ipa"><strong>biɬo</strong></td><td>岩陰・洞の入口</td><td>地形・天候・水・植物</td><td class="ipa">biɬ</td><td class="ipa">bisu</td><td class="ipa">biɬo</td><td class="ipa">biro</td><td class="ipa">bilo</td></tr>
+<tr><th scope="row">ROOT-0164</th><td class="ipa"><strong>gipo</strong></td><td>砂州・浅瀬</td><td>地形・天候・水・植物</td><td class="ipa">gip</td><td class="ipa">gipu</td><td class="ipa">gipo</td><td class="ipa">gipo</td><td class="ipa">gibo</td></tr>
+<tr><th scope="row">ROOT-0165</th><td class="ipa"><strong>qate</strong></td><td>沼・湿地</td><td>地形・天候・水・植物</td><td class="ipa">qat</td><td class="ipa">qate</td><td class="ipa">kate</td><td class="ipa">qate</td><td class="ipa">qade</td></tr>
+<tr><th scope="row">ROOT-0166</th><td class="ipa"><strong>qejo</strong></td><td>泉</td><td>地形・天候・水・植物</td><td class="ipa">qej</td><td class="ipa">qeju</td><td class="ipa">kejo</td><td class="ipa">qojo</td><td class="ipa">qejo</td></tr>
+<tr><th scope="row">ROOT-0167</th><td class="ipa"><strong>ɬejo</strong></td><td>渦</td><td>地形・天候・水・植物</td><td class="ipa">ɬej</td><td class="ipa">seju</td><td class="ipa">ɬejo</td><td class="ipa">rojo</td><td class="ipa">lejo</td></tr>
+<tr><th scope="row">ROOT-0168</th><td class="ipa"><strong>kobi</strong></td><td>潮汐</td><td>地形・天候・水・植物</td><td class="ipa">kob</td><td class="ipa">kubi</td><td class="ipa">kobi</td><td class="ipa">kobi</td><td class="ipa">kobi</td></tr>
+<tr><th scope="row">ROOT-0169</th><td class="ipa"><strong>baji</strong></td><td>突風</td><td>地形・天候・水・植物</td><td class="ipa">baj</td><td class="ipa">baji</td><td class="ipa">baji</td><td class="ipa">baji</td><td class="ipa">baji</td></tr>
+<tr><th scope="row">ROOT-0170</th><td class="ipa"><strong>japo</strong></td><td>礁・浅瀬</td><td>地形・天候・水・植物</td><td class="ipa">jap</td><td class="ipa">japu</td><td class="ipa">japo</td><td class="ipa">jopo</td><td class="ipa">jabo</td></tr>
+<tr><th scope="row">ROOT-0171</th><td class="ipa"><strong>pise</strong></td><td>露</td><td>地形・天候・水・植物</td><td class="ipa">pis</td><td class="ipa">pise</td><td class="ipa">pise</td><td class="ipa">pise</td><td class="ipa">pize</td></tr>
+<tr><th scope="row">ROOT-0172</th><td class="ipa"><strong>tisa</strong></td><td>氾濫する</td><td>地形・天候・水・植物</td><td class="ipa">tis</td><td class="ipa">tisa</td><td class="ipa">tisa</td><td class="ipa">tisa</td><td class="ipa">tiza</td></tr>
+<tr><th scope="row">ROOT-0173</th><td class="ipa"><strong>xori</strong></td><td>乾燥した風</td><td>地形・天候・水・植物</td><td class="ipa">xor</td><td class="ipa">xuri</td><td class="ipa">xori</td><td class="ipa">hori</td><td class="ipa">xori</td></tr>
+<tr><th scope="row">ROOT-0174</th><td class="ipa"><strong>goma</strong></td><td>濃霧</td><td>地形・天候・水・植物</td><td class="ipa">gom</td><td class="ipa">guma</td><td class="ipa">goma</td><td class="ipa">goma</td><td class="ipa">goma</td></tr>
+<tr><th scope="row">ROOT-0175</th><td class="ipa"><strong>ɬodi</strong></td><td>樹皮</td><td>地形・天候・水・植物</td><td class="ipa">ɬod</td><td class="ipa">sudi</td><td class="ipa">ɬodi</td><td class="ipa">rodi</td><td class="ipa">lodi</td></tr>
+<tr><th scope="row">ROOT-0176</th><td class="ipa"><strong>raɬa</strong></td><td>枝</td><td>地形・天候・水・植物</td><td class="ipa">raɬ</td><td class="ipa">rasa</td><td class="ipa">raɬa</td><td class="ipa">rara</td><td class="ipa">rala</td></tr>
+<tr><th scope="row">ROOT-0177</th><td class="ipa"><strong>bora</strong></td><td>幹</td><td>地形・天候・水・植物</td><td class="ipa">bor</td><td class="ipa">bura</td><td class="ipa">bora</td><td class="ipa">bora</td><td class="ipa">bora</td></tr>
+<tr><th scope="row">ROOT-0178</th><td class="ipa"><strong>jela</strong></td><td>花</td><td>地形・天候・水・植物</td><td class="ipa">jel</td><td class="ipa">jela</td><td class="ipa">jela</td><td class="ipa">jera</td><td class="ipa">jela</td></tr>
+<tr><th scope="row">ROOT-0179</th><td class="ipa"><strong>poma</strong></td><td>実</td><td>地形・天候・水・植物</td><td class="ipa">pom</td><td class="ipa">puma</td><td class="ipa">poma</td><td class="ipa">poma</td><td class="ipa">poma</td></tr>
+<tr><th scope="row">ROOT-0180</th><td class="ipa"><strong>qori</strong></td><td>根</td><td>地形・天候・水・植物</td><td class="ipa">qor</td><td class="ipa">quri</td><td class="ipa">kori</td><td class="ipa">qori</td><td class="ipa">qori</td></tr>
+<tr><th scope="row">ROOT-0181</th><td class="ipa"><strong>jexo</strong></td><td>蔓</td><td>地形・天候・水・植物</td><td class="ipa">jex</td><td class="ipa">jexu</td><td class="ipa">jexo</td><td class="ipa">joxo</td><td class="ipa">jexo</td></tr>
+<tr><th scope="row">ROOT-0182</th><td class="ipa"><strong>pexo</strong></td><td>殻を持つ軟体動物</td><td>地形・天候・水・植物</td><td class="ipa">pex</td><td class="ipa">pexu</td><td class="ipa">pexo</td><td class="ipa">poxo</td><td class="ipa">pexo</td></tr>
+<tr><th scope="row">ROOT-0183</th><td class="ipa"><strong>meɬa</strong></td><td>苔</td><td>地形・天候・水・植物</td><td class="ipa">meɬ</td><td class="ipa">mesa</td><td class="ipa">meɬa</td><td class="ipa">mera</td><td class="ipa">mela</td></tr>
+<tr><th scope="row">ROOT-0184</th><td class="ipa"><strong>ɬaro</strong></td><td>草</td><td>地形・天候・水・植物</td><td class="ipa">ɬar</td><td class="ipa">saru</td><td class="ipa">ɬaro</td><td class="ipa">roro</td><td class="ipa">laro</td></tr>
+<tr><th scope="row">ROOT-0185</th><td class="ipa"><strong>bola</strong></td><td>低木</td><td>地形・天候・水・植物</td><td class="ipa">bol</td><td class="ipa">bula</td><td class="ipa">bola</td><td class="ipa">bora</td><td class="ipa">bola</td></tr>
+<tr><th scope="row">ROOT-0186</th><td class="ipa"><strong>mari</strong></td><td>樹液</td><td>地形・天候・水・植物</td><td class="ipa">mar</td><td class="ipa">mari</td><td class="ipa">mari</td><td class="ipa">mari</td><td class="ipa">mari</td></tr>
+<tr><th scope="row">ROOT-0187</th><td class="ipa"><strong>pimo</strong></td><td>種子</td><td>地形・天候・水・植物</td><td class="ipa">pim</td><td class="ipa">pimu</td><td class="ipa">pimo</td><td class="ipa">pimo</td><td class="ipa">pimo</td></tr>
+<tr><th scope="row">ROOT-0188</th><td class="ipa"><strong>ɬeqo</strong></td><td>甘い実</td><td>地形・天候・水・植物</td><td class="ipa">ɬeq</td><td class="ipa">sequ</td><td class="ipa">ɬeko</td><td class="ipa">roqo</td><td class="ipa">lego</td></tr>
+<tr><th scope="row">ROOT-0189</th><td class="ipa"><strong>ɬika</strong></td><td>砂</td><td>地形・天候・水・植物</td><td class="ipa">ɬik</td><td class="ipa">sika</td><td class="ipa">ɬika</td><td class="ipa">rika</td><td class="ipa">liga</td></tr>
+<tr><th scope="row">ROOT-0190</th><td class="ipa"><strong>mata</strong></td><td>土</td><td>地形・天候・水・植物</td><td class="ipa">mat</td><td class="ipa">mata</td><td class="ipa">mata</td><td class="ipa">mata</td><td class="ipa">mada</td></tr>
+<tr><th scope="row">ROOT-0191</th><td class="ipa"><strong>mona</strong></td><td>洞窟の奥</td><td>地形・天候・水・植物</td><td class="ipa">mon</td><td class="ipa">muna</td><td class="ipa">mona</td><td class="ipa">mona</td><td class="ipa">mona</td></tr>
+<tr><th scope="row">ROOT-0192</th><td class="ipa"><strong>pori</strong></td><td>高地</td><td>地形・天候・水・植物</td><td class="ipa">por</td><td class="ipa">puri</td><td class="ipa">pori</td><td class="ipa">pori</td><td class="ipa">pori</td></tr>
+<tr><th scope="row">ROOT-0193</th><td class="ipa"><strong>roqo</strong></td><td>谷底</td><td>地形・天候・水・植物</td><td class="ipa">roq</td><td class="ipa">ruqu</td><td class="ipa">roko</td><td class="ipa">roqo</td><td class="ipa">rogo</td></tr>
+<tr><th scope="row">ROOT-0194</th><td class="ipa"><strong>bima</strong></td><td>霧雨</td><td>地形・天候・水・植物</td><td class="ipa">bim</td><td class="ipa">bima</td><td class="ipa">bima</td><td class="ipa">bima</td><td class="ipa">bima</td></tr>
+<tr><th scope="row">ROOT-0195</th><td class="ipa"><strong>qola</strong></td><td>外洋</td><td>地形・天候・水・植物</td><td class="ipa">qol</td><td class="ipa">qula</td><td class="ipa">kola</td><td class="ipa">qora</td><td class="ipa">qola</td></tr>
+<tr><th scope="row">ROOT-0196</th><td class="ipa"><strong>qepi</strong></td><td>夜の冷気</td><td>地形・天候・水・植物</td><td class="ipa">qep</td><td class="ipa">qepi</td><td class="ipa">kepi</td><td class="ipa">qepi</td><td class="ipa">qebi</td></tr>
+<tr><th scope="row">ROOT-0197</th><td class="ipa"><strong>ɬoɬa</strong></td><td>日差し</td><td>地形・天候・水・植物</td><td class="ipa">ɬoɬ</td><td class="ipa">susa</td><td class="ipa">ɬoɬa</td><td class="ipa">rora</td><td class="ipa">lola</td></tr>
+<tr><th scope="row">ROOT-0198</th><td class="ipa"><strong>ɬira</strong></td><td>雨季</td><td>地形・天候・水・植物</td><td class="ipa">ɬir</td><td class="ipa">sira</td><td class="ipa">ɬira</td><td class="ipa">rira</td><td class="ipa">lira</td></tr>
+<tr><th scope="row">ROOT-0199</th><td class="ipa"><strong>ɬema</strong></td><td>季節風</td><td>地形・天候・水・植物</td><td class="ipa">ɬem</td><td class="ipa">sema</td><td class="ipa">ɬema</td><td class="ipa">rema</td><td class="ipa">lema</td></tr>
+<tr><th scope="row">ROOT-0200</th><td class="ipa"><strong>semi</strong></td><td>清流</td><td>地形・天候・水・植物</td><td class="ipa">sem</td><td class="ipa">semi</td><td class="ipa">semi</td><td class="ipa">semi</td><td class="ipa">semi</td></tr>
+<tr><th scope="row">ROOT-0201</th><td class="ipa"><strong>qoba</strong></td><td>有蹄類</td><td>動物・狩猟・漁労・調理</td><td class="ipa">qob</td><td class="ipa">quba</td><td class="ipa">koba</td><td class="ipa">qoba</td><td class="ipa">qoba</td></tr>
+<tr><th scope="row">ROOT-0202</th><td class="ipa"><strong>xeɬi</strong></td><td>大型肉食獣</td><td>動物・狩猟・漁労・調理</td><td class="ipa">xeɬ</td><td class="ipa">xesi</td><td class="ipa">xeɬi</td><td class="ipa">heri</td><td class="ipa">xeli</td></tr>
+<tr><th scope="row">ROOT-0203</th><td class="ipa"><strong>bato</strong></td><td>大型飛翔生物</td><td>動物・狩猟・漁労・調理</td><td class="ipa">bat</td><td class="ipa">batu</td><td class="ipa">bato</td><td class="ipa">boto</td><td class="ipa">bado</td></tr>
+<tr><th scope="row">ROOT-0204</th><td class="ipa"><strong>ɬiga</strong></td><td>大蛇類</td><td>動物・狩猟・漁労・調理</td><td class="ipa">ɬig</td><td class="ipa">siga</td><td class="ipa">ɬiga</td><td class="ipa">riga</td><td class="ipa">liga</td></tr>
+<tr><th scope="row">ROOT-0205</th><td class="ipa"><strong>ɬoqe</strong></td><td>小鳥類</td><td>動物・狩猟・漁労・調理</td><td class="ipa">ɬoq</td><td class="ipa">suqe</td><td class="ipa">ɬoke</td><td class="ipa">roqe</td><td class="ipa">loge</td></tr>
+<tr><th scope="row">ROOT-0206</th><td class="ipa"><strong>piko</strong></td><td>淡水魚類</td><td>動物・狩猟・漁労・調理</td><td class="ipa">pik</td><td class="ipa">piku</td><td class="ipa">piko</td><td class="ipa">piko</td><td class="ipa">pigo</td></tr>
+<tr><th scope="row">ROOT-0207</th><td class="ipa"><strong>ɬaxe</strong></td><td>這う小動物</td><td>動物・狩猟・漁労・調理</td><td class="ipa">ɬax</td><td class="ipa">saxe</td><td class="ipa">ɬaxe</td><td class="ipa">raxe</td><td class="ipa">laxe</td></tr>
+<tr><th scope="row">ROOT-0208</th><td class="ipa"><strong>ɬako</strong></td><td>昆虫類</td><td>動物・狩猟・漁労・調理</td><td class="ipa">ɬak</td><td class="ipa">saku</td><td class="ipa">ɬako</td><td class="ipa">roko</td><td class="ipa">lago</td></tr>
+<tr><th scope="row">ROOT-0209</th><td class="ipa"><strong>qebo</strong></td><td>四足獣</td><td>動物・狩猟・漁労・調理</td><td class="ipa">qeb</td><td class="ipa">qebu</td><td class="ipa">kebo</td><td class="ipa">qobo</td><td class="ipa">qebo</td></tr>
+<tr><th scope="row">ROOT-0210</th><td class="ipa"><strong>ɬaqo</strong></td><td>獲物の肉</td><td>動物・狩猟・漁労・調理</td><td class="ipa">ɬaq</td><td class="ipa">saqu</td><td class="ipa">ɬako</td><td class="ipa">roqo</td><td class="ipa">lago</td></tr>
+<tr><th scope="row">ROOT-0211</th><td class="ipa"><strong>moxe</strong></td><td>角・牙</td><td>動物・狩猟・漁労・調理</td><td class="ipa">mox</td><td class="ipa">muxe</td><td class="ipa">moxe</td><td class="ipa">moxe</td><td class="ipa">moxe</td></tr>
+<tr><th scope="row">ROOT-0212</th><td class="ipa"><strong>ɬiqo</strong></td><td>獣脂</td><td>動物・狩猟・漁労・調理</td><td class="ipa">ɬiq</td><td class="ipa">siqu</td><td class="ipa">ɬiko</td><td class="ipa">riqo</td><td class="ipa">ligo</td></tr>
+<tr><th scope="row">ROOT-0213</th><td class="ipa"><strong>poja</strong></td><td>銛</td><td>動物・狩猟・漁労・調理</td><td class="ipa">poj</td><td class="ipa">puja</td><td class="ipa">poja</td><td class="ipa">poja</td><td class="ipa">poja</td></tr>
+<tr><th scope="row">ROOT-0214</th><td class="ipa"><strong>kade</strong></td><td>漕ぐ</td><td>動物・狩猟・漁労・調理</td><td class="ipa">kad</td><td class="ipa">kade</td><td class="ipa">kade</td><td class="ipa">kade</td><td class="ipa">kade</td></tr>
+<tr><th scope="row">ROOT-0215</th><td class="ipa"><strong>ɬaʔo</strong></td><td>罠・落とし穴</td><td>動物・狩猟・漁労・調理</td><td class="ipa">ɬaʔ</td><td class="ipa">saʔu</td><td class="ipa">ɬaʔo</td><td class="ipa">roʔo</td><td class="ipa">laʔo</td></tr>
+<tr><th scope="row">ROOT-0216</th><td class="ipa"><strong>ɬili</strong></td><td>刃</td><td>動物・狩猟・漁労・調理</td><td class="ipa">ɬil</td><td class="ipa">sili</td><td class="ipa">ɬili</td><td class="ipa">riri</td><td class="ipa">lili</td></tr>
+<tr><th scope="row">ROOT-0217</th><td class="ipa"><strong>pide</strong></td><td>網</td><td>動物・狩猟・漁労・調理</td><td class="ipa">pid</td><td class="ipa">pide</td><td class="ipa">pide</td><td class="ipa">pide</td><td class="ipa">pide</td></tr>
+<tr><th scope="row">ROOT-0218</th><td class="ipa"><strong>qaki</strong></td><td>槍</td><td>動物・狩猟・漁労・調理</td><td class="ipa">qak</td><td class="ipa">qaki</td><td class="ipa">kaki</td><td class="ipa">qaki</td><td class="ipa">qagi</td></tr>
+<tr><th scope="row">ROOT-0219</th><td class="ipa"><strong>ɬego</strong></td><td>棍棒</td><td>動物・狩猟・漁労・調理</td><td class="ipa">ɬeg</td><td class="ipa">segu</td><td class="ipa">ɬego</td><td class="ipa">rogo</td><td class="ipa">lego</td></tr>
+<tr><th scope="row">ROOT-0220</th><td class="ipa"><strong>ɬopo</strong></td><td>追跡</td><td>動物・狩猟・漁労・調理</td><td class="ipa">ɬop</td><td class="ipa">supu</td><td class="ipa">ɬopo</td><td class="ipa">ropo</td><td class="ipa">lobo</td></tr>
+<tr><th scope="row">ROOT-0221</th><td class="ipa"><strong>qapa</strong></td><td>仕留める</td><td>動物・狩猟・漁労・調理</td><td class="ipa">qap</td><td class="ipa">qapa</td><td class="ipa">kapa</td><td class="ipa">qapa</td><td class="ipa">qaba</td></tr>
+<tr><th scope="row">ROOT-0222</th><td class="ipa"><strong>ɬena</strong></td><td>解体する</td><td>動物・狩猟・漁労・調理</td><td class="ipa">ɬen</td><td class="ipa">sena</td><td class="ipa">ɬena</td><td class="ipa">rena</td><td class="ipa">lena</td></tr>
+<tr><th scope="row">ROOT-0223</th><td class="ipa"><strong>ɬoka</strong></td><td>皮を剥ぐ</td><td>動物・狩猟・漁労・調理</td><td class="ipa">ɬok</td><td class="ipa">suka</td><td class="ipa">ɬoka</td><td class="ipa">roka</td><td class="ipa">loga</td></tr>
+<tr><th scope="row">ROOT-0224</th><td class="ipa"><strong>qira</strong></td><td>干す</td><td>動物・狩猟・漁労・調理</td><td class="ipa">qir</td><td class="ipa">qira</td><td class="ipa">kira</td><td class="ipa">qira</td><td class="ipa">qira</td></tr>
+<tr><th scope="row">ROOT-0225</th><td class="ipa"><strong>taqe</strong></td><td>燻す</td><td>動物・狩猟・漁労・調理</td><td class="ipa">taq</td><td class="ipa">taqe</td><td class="ipa">take</td><td class="ipa">taqe</td><td class="ipa">tage</td></tr>
+<tr><th scope="row">ROOT-0226</th><td class="ipa"><strong>pika</strong></td><td>焼く</td><td>動物・狩猟・漁労・調理</td><td class="ipa">pik</td><td class="ipa">pika</td><td class="ipa">pika</td><td class="ipa">pika</td><td class="ipa">piga</td></tr>
+<tr><th scope="row">ROOT-0227</th><td class="ipa"><strong>bika</strong></td><td>煮る</td><td>動物・狩猟・漁労・調理</td><td class="ipa">bik</td><td class="ipa">bika</td><td class="ipa">bika</td><td class="ipa">bika</td><td class="ipa">biga</td></tr>
+<tr><th scope="row">ROOT-0228</th><td class="ipa"><strong>ɬaqa</strong></td><td>塩漬けする</td><td>動物・狩猟・漁労・調理</td><td class="ipa">ɬaq</td><td class="ipa">saqa</td><td class="ipa">ɬaka</td><td class="ipa">raqa</td><td class="ipa">laga</td></tr>
+<tr><th scope="row">ROOT-0229</th><td class="ipa"><strong>ɬade</strong></td><td>釣り針</td><td>動物・狩猟・漁労・調理</td><td class="ipa">ɬad</td><td class="ipa">sade</td><td class="ipa">ɬade</td><td class="ipa">rade</td><td class="ipa">lade</td></tr>
+<tr><th scope="row">ROOT-0230</th><td class="ipa"><strong>mena</strong></td><td>餌</td><td>動物・狩猟・漁労・調理</td><td class="ipa">men</td><td class="ipa">mena</td><td class="ipa">mena</td><td class="ipa">mena</td><td class="ipa">mena</td></tr>
+<tr><th scope="row">ROOT-0231</th><td class="ipa"><strong>ɬoba</strong></td><td>狩猟集団</td><td>動物・狩猟・漁労・調理</td><td class="ipa">ɬob</td><td class="ipa">suba</td><td class="ipa">ɬoba</td><td class="ipa">roba</td><td class="ipa">loba</td></tr>
+<tr><th scope="row">ROOT-0232</th><td class="ipa"><strong>ɬori</strong></td><td>足跡</td><td>動物・狩猟・漁労・調理</td><td class="ipa">ɬor</td><td class="ipa">suri</td><td class="ipa">ɬori</td><td class="ipa">rori</td><td class="ipa">lori</td></tr>
+<tr><th scope="row">ROOT-0233</th><td class="ipa"><strong>ɬeka</strong></td><td>巣</td><td>動物・狩猟・漁労・調理</td><td class="ipa">ɬek</td><td class="ipa">seka</td><td class="ipa">ɬeka</td><td class="ipa">reka</td><td class="ipa">lega</td></tr>
+<tr><th scope="row">ROOT-0234</th><td class="ipa"><strong>qaka</strong></td><td>触れること・接触面</td><td>動物・狩猟・漁労・調理</td><td class="ipa">qak</td><td class="ipa">qaka</td><td class="ipa">kaka</td><td class="ipa">qaka</td><td class="ipa">qaga</td></tr>
+<tr><th scope="row">ROOT-0235</th><td class="ipa"><strong>mepa</strong></td><td>皮・獣皮</td><td>動物・狩猟・漁労・調理</td><td class="ipa">mep</td><td class="ipa">mepa</td><td class="ipa">mepa</td><td class="ipa">mepa</td><td class="ipa">meba</td></tr>
+<tr><th scope="row">ROOT-0236</th><td class="ipa"><strong>ɬana</strong></td><td>骨器</td><td>動物・狩猟・漁労・調理</td><td class="ipa">ɬan</td><td class="ipa">sana</td><td class="ipa">ɬana</td><td class="ipa">rana</td><td class="ipa">lana</td></tr>
+<tr><th scope="row">ROOT-0237</th><td class="ipa"><strong>qena</strong></td><td>入江</td><td>動物・狩猟・漁労・調理</td><td class="ipa">qen</td><td class="ipa">qena</td><td class="ipa">kena</td><td class="ipa">qena</td><td class="ipa">qena</td></tr>
+<tr><th scope="row">ROOT-0238</th><td class="ipa"><strong>moba</strong></td><td>獲物</td><td>動物・狩猟・漁労・調理</td><td class="ipa">mob</td><td class="ipa">muba</td><td class="ipa">moba</td><td class="ipa">moba</td><td class="ipa">moba</td></tr>
+<tr><th scope="row">ROOT-0239</th><td class="ipa"><strong>ɬela</strong></td><td>分け前</td><td>動物・狩猟・漁労・調理</td><td class="ipa">ɬel</td><td class="ipa">sela</td><td class="ipa">ɬela</td><td class="ipa">rera</td><td class="ipa">lela</td></tr>
+<tr><th scope="row">ROOT-0240</th><td class="ipa"><strong>qoko</strong></td><td>保存食</td><td>動物・狩猟・漁労・調理</td><td class="ipa">qok</td><td class="ipa">quku</td><td class="ipa">koko</td><td class="ipa">qoko</td><td class="ipa">qogo</td></tr>
+<tr><th scope="row">ROOT-0241</th><td class="ipa"><strong>qadi</strong></td><td>石斧</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">qad</td><td class="ipa">qadi</td><td class="ipa">kadi</td><td class="ipa">qadi</td><td class="ipa">qadi</td></tr>
+<tr><th scope="row">ROOT-0242</th><td class="ipa"><strong>tepa</strong></td><td>木の皿</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">tep</td><td class="ipa">tepa</td><td class="ipa">tepa</td><td class="ipa">tepa</td><td class="ipa">teba</td></tr>
+<tr><th scope="row">ROOT-0243</th><td class="ipa"><strong>xomi</strong></td><td>編み籠</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">xom</td><td class="ipa">xumi</td><td class="ipa">xomi</td><td class="ipa">homi</td><td class="ipa">xomi</td></tr>
+<tr><th scope="row">ROOT-0244</th><td class="ipa"><strong>beʔo</strong></td><td>火起こし具</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">beʔ</td><td class="ipa">beʔu</td><td class="ipa">beʔo</td><td class="ipa">boʔo</td><td class="ipa">beʔo</td></tr>
+<tr><th scope="row">ROOT-0245</th><td class="ipa"><strong>ɬeʔa</strong></td><td>樹皮布</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">ɬeʔ</td><td class="ipa">seʔa</td><td class="ipa">ɬeʔa</td><td class="ipa">reʔa</td><td class="ipa">leʔa</td></tr>
+<tr><th scope="row">ROOT-0246</th><td class="ipa"><strong>koʔo</strong></td><td>舟</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">koʔ</td><td class="ipa">kuʔu</td><td class="ipa">koʔo</td><td class="ipa">koʔo</td><td class="ipa">koʔo</td></tr>
+<tr><th scope="row">ROOT-0247</th><td class="ipa"><strong>naʔi</strong></td><td>壺・土器</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">naʔ</td><td class="ipa">naʔi</td><td class="ipa">naʔi</td><td class="ipa">naʔi</td><td class="ipa">naʔi</td></tr>
+<tr><th scope="row">ROOT-0248</th><td class="ipa"><strong>meʔo</strong></td><td>紐・縄</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">meʔ</td><td class="ipa">meʔu</td><td class="ipa">meʔo</td><td class="ipa">moʔo</td><td class="ipa">meʔo</td></tr>
+<tr><th scope="row">ROOT-0249</th><td class="ipa"><strong>piʔa</strong></td><td>針</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">piʔ</td><td class="ipa">piʔa</td><td class="ipa">piʔa</td><td class="ipa">piʔa</td><td class="ipa">piʔa</td></tr>
+<tr><th scope="row">ROOT-0250</th><td class="ipa"><strong>doʔa</strong></td><td>屋根</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">doʔ</td><td class="ipa">duʔa</td><td class="ipa">doʔa</td><td class="ipa">doʔa</td><td class="ipa">doʔa</td></tr>
+<tr><th scope="row">ROOT-0251</th><td class="ipa"><strong>soqi</strong></td><td>壁・囲い</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">soq</td><td class="ipa">suqi</td><td class="ipa">soki</td><td class="ipa">soqi</td><td class="ipa">sogi</td></tr>
+<tr><th scope="row">ROOT-0252</th><td class="ipa"><strong>raɬo</strong></td><td>柱</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">raɬ</td><td class="ipa">rasu</td><td class="ipa">raɬo</td><td class="ipa">roro</td><td class="ipa">ralo</td></tr>
+<tr><th scope="row">ROOT-0253</th><td class="ipa"><strong>geʔa</strong></td><td>床・寝台</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">geʔ</td><td class="ipa">geʔa</td><td class="ipa">geʔa</td><td class="ipa">geʔa</td><td class="ipa">geʔa</td></tr>
+<tr><th scope="row">ROOT-0254</th><td class="ipa"><strong>jibo</strong></td><td>衣服・腰布</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">jib</td><td class="ipa">jibu</td><td class="ipa">jibo</td><td class="ipa">jibo</td><td class="ipa">jibo</td></tr>
+<tr><th scope="row">ROOT-0255</th><td class="ipa"><strong>qemo</strong></td><td>帽子・頭巾</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">qem</td><td class="ipa">qemu</td><td class="ipa">kemo</td><td class="ipa">qomo</td><td class="ipa">qemo</td></tr>
+<tr><th scope="row">ROOT-0256</th><td class="ipa"><strong>tiʔo</strong></td><td>履物</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">tiʔ</td><td class="ipa">tiʔu</td><td class="ipa">tiʔo</td><td class="ipa">tiʔo</td><td class="ipa">tiʔo</td></tr>
+<tr><th scope="row">ROOT-0257</th><td class="ipa"><strong>ɬabo</strong></td><td>袋・背負い具</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">ɬab</td><td class="ipa">sabu</td><td class="ipa">ɬabo</td><td class="ipa">robo</td><td class="ipa">labo</td></tr>
+<tr><th scope="row">ROOT-0258</th><td class="ipa"><strong>kepa</strong></td><td>刃の研ぎ石</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">kep</td><td class="ipa">kepa</td><td class="ipa">kepa</td><td class="ipa">kepa</td><td class="ipa">keba</td></tr>
+<tr><th scope="row">ROOT-0259</th><td class="ipa"><strong>bodi</strong></td><td>掘り棒</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">bod</td><td class="ipa">budi</td><td class="ipa">bodi</td><td class="ipa">bodi</td><td class="ipa">bodi</td></tr>
+<tr><th scope="row">ROOT-0260</th><td class="ipa"><strong>xaʔe</strong></td><td>火床・炉</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">xaʔ</td><td class="ipa">xaʔe</td><td class="ipa">xaʔe</td><td class="ipa">haʔe</td><td class="ipa">xaʔe</td></tr>
+<tr><th scope="row">ROOT-0261</th><td class="ipa"><strong>misa</strong></td><td>灰</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">mis</td><td class="ipa">misa</td><td class="ipa">misa</td><td class="ipa">misa</td><td class="ipa">miza</td></tr>
+<tr><th scope="row">ROOT-0262</th><td class="ipa"><strong>neɬo</strong></td><td>炭</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">neɬ</td><td class="ipa">nesu</td><td class="ipa">neɬo</td><td class="ipa">noro</td><td class="ipa">nelo</td></tr>
+<tr><th scope="row">ROOT-0263</th><td class="ipa"><strong>poqe</strong></td><td>粘土</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">poq</td><td class="ipa">puqe</td><td class="ipa">poke</td><td class="ipa">poqe</td><td class="ipa">poge</td></tr>
+<tr><th scope="row">ROOT-0264</th><td class="ipa"><strong>gila</strong></td><td>木材</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">gil</td><td class="ipa">gila</td><td class="ipa">gila</td><td class="ipa">gira</td><td class="ipa">gila</td></tr>
+<tr><th scope="row">ROOT-0265</th><td class="ipa"><strong>doʔi</strong></td><td>石材</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">doʔ</td><td class="ipa">duʔi</td><td class="ipa">doʔi</td><td class="ipa">doʔi</td><td class="ipa">doʔi</td></tr>
+<tr><th scope="row">ROOT-0266</th><td class="ipa"><strong>saʔo</strong></td><td>骨材</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">saʔ</td><td class="ipa">saʔu</td><td class="ipa">saʔo</td><td class="ipa">soʔo</td><td class="ipa">saʔo</td></tr>
+<tr><th scope="row">ROOT-0267</th><td class="ipa"><strong>qoti</strong></td><td>貝殻材</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">qot</td><td class="ipa">quti</td><td class="ipa">koti</td><td class="ipa">qoti</td><td class="ipa">qodi</td></tr>
+<tr><th scope="row">ROOT-0268</th><td class="ipa"><strong>ɬebi</strong></td><td>布・織物</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">ɬeb</td><td class="ipa">sebi</td><td class="ipa">ɬebi</td><td class="ipa">rebi</td><td class="ipa">lebi</td></tr>
+<tr><th scope="row">ROOT-0269</th><td class="ipa"><strong>pako</strong></td><td>編む</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">pak</td><td class="ipa">paku</td><td class="ipa">pako</td><td class="ipa">poko</td><td class="ipa">pago</td></tr>
+<tr><th scope="row">ROOT-0270</th><td class="ipa"><strong>jeqi</strong></td><td>削る</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">jeq</td><td class="ipa">jeqi</td><td class="ipa">jeki</td><td class="ipa">jeqi</td><td class="ipa">jegi</td></tr>
+<tr><th scope="row">ROOT-0271</th><td class="ipa"><strong>xada</strong></td><td>磨く</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">xad</td><td class="ipa">xada</td><td class="ipa">xada</td><td class="ipa">hada</td><td class="ipa">xada</td></tr>
+<tr><th scope="row">ROOT-0272</th><td class="ipa"><strong>moti</strong></td><td>結ぶ</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">mot</td><td class="ipa">muti</td><td class="ipa">moti</td><td class="ipa">moti</td><td class="ipa">modi</td></tr>
+<tr><th scope="row">ROOT-0273</th><td class="ipa"><strong>bela</strong></td><td>縫う</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">bel</td><td class="ipa">bela</td><td class="ipa">bela</td><td class="ipa">bera</td><td class="ipa">bela</td></tr>
+<tr><th scope="row">ROOT-0274</th><td class="ipa"><strong>kiso</strong></td><td>切断具</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">kis</td><td class="ipa">kisu</td><td class="ipa">kiso</td><td class="ipa">kiso</td><td class="ipa">kizo</td></tr>
+<tr><th scope="row">ROOT-0275</th><td class="ipa"><strong>ɬaga</strong></td><td>住居の入口</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">ɬag</td><td class="ipa">saga</td><td class="ipa">ɬaga</td><td class="ipa">raga</td><td class="ipa">laga</td></tr>
+<tr><th scope="row">ROOT-0276</th><td class="ipa"><strong>qope</strong></td><td>貯蔵庫</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">qop</td><td class="ipa">qupe</td><td class="ipa">kope</td><td class="ipa">qope</td><td class="ipa">qobe</td></tr>
+<tr><th scope="row">ROOT-0277</th><td class="ipa"><strong>teʔi</strong></td><td>囲炉裏</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">teʔ</td><td class="ipa">teʔi</td><td class="ipa">teʔi</td><td class="ipa">teʔi</td><td class="ipa">teʔi</td></tr>
+<tr><th scope="row">ROOT-0278</th><td class="ipa"><strong>naʔa</strong></td><td>集会所</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">naʔ</td><td class="ipa">naʔa</td><td class="ipa">naʔa</td><td class="ipa">naʔa</td><td class="ipa">naʔa</td></tr>
+<tr><th scope="row">ROOT-0279</th><td class="ipa"><strong>geʔi</strong></td><td>物見台</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">geʔ</td><td class="ipa">geʔi</td><td class="ipa">geʔi</td><td class="ipa">geʔi</td><td class="ipa">geʔi</td></tr>
+<tr><th scope="row">ROOT-0280</th><td class="ipa"><strong>ripa</strong></td><td>橋・渡し</td><td>道具・素材・住居・衣服・工芸</td><td class="ipa">rip</td><td class="ipa">ripa</td><td class="ipa">ripa</td><td class="ipa">ripa</td><td class="ipa">riba</td></tr>
+<tr><th scope="row">ROOT-0281</th><td class="ipa"><strong>qobi</strong></td><td>登る</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">qob</td><td class="ipa">qubi</td><td class="ipa">kobi</td><td class="ipa">qobi</td><td class="ipa">qobi</td></tr>
+<tr><th scope="row">ROOT-0282</th><td class="ipa"><strong>tebo</strong></td><td>降りる</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">teb</td><td class="ipa">tebu</td><td class="ipa">tebo</td><td class="ipa">tobo</td><td class="ipa">tebo</td></tr>
+<tr><th scope="row">ROOT-0283</th><td class="ipa"><strong>xano</strong></td><td>泳ぐ</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">xan</td><td class="ipa">xanu</td><td class="ipa">xano</td><td class="ipa">hono</td><td class="ipa">xano</td></tr>
+<tr><th scope="row">ROOT-0284</th><td class="ipa"><strong>bida</strong></td><td>跳ぶ</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">bid</td><td class="ipa">bida</td><td class="ipa">bida</td><td class="ipa">bida</td><td class="ipa">bida</td></tr>
+<tr><th scope="row">ROOT-0285</th><td class="ipa"><strong>ɬogi</strong></td><td>漂う</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">ɬog</td><td class="ipa">sugi</td><td class="ipa">ɬogi</td><td class="ipa">rogi</td><td class="ipa">logi</td></tr>
+<tr><th scope="row">ROOT-0286</th><td class="ipa"><strong>kebo</strong></td><td>立つ</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">keb</td><td class="ipa">kebu</td><td class="ipa">kebo</td><td class="ipa">kobo</td><td class="ipa">kebo</td></tr>
+<tr><th scope="row">ROOT-0287</th><td class="ipa"><strong>noda</strong></td><td>座る</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">nod</td><td class="ipa">nuda</td><td class="ipa">noda</td><td class="ipa">noda</td><td class="ipa">noda</td></tr>
+<tr><th scope="row">ROOT-0288</th><td class="ipa"><strong>mebi</strong></td><td>横たわる</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">meb</td><td class="ipa">mebi</td><td class="ipa">mebi</td><td class="ipa">mebi</td><td class="ipa">mebi</td></tr>
+<tr><th scope="row">ROOT-0289</th><td class="ipa"><strong>palo</strong></td><td>掴む</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">pal</td><td class="ipa">palu</td><td class="ipa">palo</td><td class="ipa">poro</td><td class="ipa">palo</td></tr>
+<tr><th scope="row">ROOT-0290</th><td class="ipa"><strong>deqo</strong></td><td>放す</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">deq</td><td class="ipa">dequ</td><td class="ipa">deko</td><td class="ipa">doqo</td><td class="ipa">dego</td></tr>
+<tr><th scope="row">ROOT-0291</th><td class="ipa"><strong>soqa</strong></td><td>押す</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">soq</td><td class="ipa">suqa</td><td class="ipa">soka</td><td class="ipa">soqa</td><td class="ipa">soga</td></tr>
+<tr><th scope="row">ROOT-0292</th><td class="ipa"><strong>raqi</strong></td><td>引く</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">raq</td><td class="ipa">raqi</td><td class="ipa">raki</td><td class="ipa">raqi</td><td class="ipa">ragi</td></tr>
+<tr><th scope="row">ROOT-0293</th><td class="ipa"><strong>gobi</strong></td><td>運ぶ</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">gob</td><td class="ipa">gubi</td><td class="ipa">gobi</td><td class="ipa">gobi</td><td class="ipa">gobi</td></tr>
+<tr><th scope="row">ROOT-0294</th><td class="ipa"><strong>jema</strong></td><td>投げる</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">jem</td><td class="ipa">jema</td><td class="ipa">jema</td><td class="ipa">jema</td><td class="ipa">jema</td></tr>
+<tr><th scope="row">ROOT-0295</th><td class="ipa"><strong>qelo</strong></td><td>拾う</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">qel</td><td class="ipa">qelu</td><td class="ipa">kelo</td><td class="ipa">qoro</td><td class="ipa">qelo</td></tr>
+<tr><th scope="row">ROOT-0296</th><td class="ipa"><strong>tida</strong></td><td>結ぶ・繋ぐ</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">tid</td><td class="ipa">tida</td><td class="ipa">tida</td><td class="ipa">tida</td><td class="ipa">tida</td></tr>
+<tr><th scope="row">ROOT-0297</th><td class="ipa"><strong>ɬado</strong></td><td>解く</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">ɬad</td><td class="ipa">sadu</td><td class="ipa">ɬado</td><td class="ipa">rodo</td><td class="ipa">lado</td></tr>
+<tr><th scope="row">ROOT-0298</th><td class="ipa"><strong>kexo</strong></td><td>岬・突き出る</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">kex</td><td class="ipa">kexu</td><td class="ipa">kexo</td><td class="ipa">koxo</td><td class="ipa">kexo</td></tr>
+<tr><th scope="row">ROOT-0299</th><td class="ipa"><strong>boki</strong></td><td>注ぐ</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">bok</td><td class="ipa">buki</td><td class="ipa">boki</td><td class="ipa">boki</td><td class="ipa">bogi</td></tr>
+<tr><th scope="row">ROOT-0300</th><td class="ipa"><strong>xado</strong></td><td>満たす</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">xad</td><td class="ipa">xadu</td><td class="ipa">xado</td><td class="ipa">hodo</td><td class="ipa">xado</td></tr>
+<tr><th scope="row">ROOT-0301</th><td class="ipa"><strong>miqo</strong></td><td>見る・見極める</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">miq</td><td class="ipa">miqu</td><td class="ipa">miko</td><td class="ipa">miqo</td><td class="ipa">migo</td></tr>
+<tr><th scope="row">ROOT-0302</th><td class="ipa"><strong>neki</strong></td><td>嗅ぐ</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">nek</td><td class="ipa">neki</td><td class="ipa">neki</td><td class="ipa">neki</td><td class="ipa">negi</td></tr>
+<tr><th scope="row">ROOT-0303</th><td class="ipa"><strong>poji</strong></td><td>味わう</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">poj</td><td class="ipa">puji</td><td class="ipa">poji</td><td class="ipa">poji</td><td class="ipa">poji</td></tr>
+<tr><th scope="row">ROOT-0304</th><td class="ipa"><strong>gaqo</strong></td><td>触れる</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">gaq</td><td class="ipa">gaqu</td><td class="ipa">gako</td><td class="ipa">goqo</td><td class="ipa">gago</td></tr>
+<tr><th scope="row">ROOT-0305</th><td class="ipa"><strong>dosi</strong></td><td>聞き分ける</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">dos</td><td class="ipa">dusi</td><td class="ipa">dosi</td><td class="ipa">dosi</td><td class="ipa">dozi</td></tr>
+<tr><th scope="row">ROOT-0306</th><td class="ipa"><strong>saqi</strong></td><td>覚える</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">saq</td><td class="ipa">saqi</td><td class="ipa">saki</td><td class="ipa">saqi</td><td class="ipa">sagi</td></tr>
+<tr><th scope="row">ROOT-0307</th><td class="ipa"><strong>qeba</strong></td><td>忘れる</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">qeb</td><td class="ipa">qeba</td><td class="ipa">keba</td><td class="ipa">qeba</td><td class="ipa">qeba</td></tr>
+<tr><th scope="row">ROOT-0308</th><td class="ipa"><strong>teɬo</strong></td><td>考える</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">teɬ</td><td class="ipa">tesu</td><td class="ipa">teɬo</td><td class="ipa">toro</td><td class="ipa">telo</td></tr>
+<tr><th scope="row">ROOT-0309</th><td class="ipa"><strong>ɬibo</strong></td><td>知る</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">ɬib</td><td class="ipa">sibu</td><td class="ipa">ɬibo</td><td class="ipa">ribo</td><td class="ipa">libo</td></tr>
+<tr><th scope="row">ROOT-0310</th><td class="ipa"><strong>koda</strong></td><td>企てる・つもりだ</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">kod</td><td class="ipa">kuda</td><td class="ipa">koda</td><td class="ipa">koda</td><td class="ipa">koda</td></tr>
+<tr><th scope="row">ROOT-0311</th><td class="ipa"><strong>bixo</strong></td><td>迷う</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">bix</td><td class="ipa">bixu</td><td class="ipa">bixo</td><td class="ipa">bixo</td><td class="ipa">bixo</td></tr>
+<tr><th scope="row">ROOT-0312</th><td class="ipa"><strong>xepi</strong></td><td>疑う</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">xep</td><td class="ipa">xepi</td><td class="ipa">xepi</td><td class="ipa">hepi</td><td class="ipa">xebi</td></tr>
+<tr><th scope="row">ROOT-0313</th><td class="ipa"><strong>naɬe</strong></td><td>信じる</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">naɬ</td><td class="ipa">nase</td><td class="ipa">naɬe</td><td class="ipa">nare</td><td class="ipa">nale</td></tr>
+<tr><th scope="row">ROOT-0314</th><td class="ipa"><strong>mexo</strong></td><td>夢見る</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">mex</td><td class="ipa">mexu</td><td class="ipa">mexo</td><td class="ipa">moxo</td><td class="ipa">mexo</td></tr>
+<tr><th scope="row">ROOT-0315</th><td class="ipa"><strong>padi</strong></td><td>呼ぶ</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">pad</td><td class="ipa">padi</td><td class="ipa">padi</td><td class="ipa">padi</td><td class="ipa">padi</td></tr>
+<tr><th scope="row">ROOT-0316</th><td class="ipa"><strong>deɬi</strong></td><td>誓う・約束する</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">deɬ</td><td class="ipa">desi</td><td class="ipa">deɬi</td><td class="ipa">deri</td><td class="ipa">deli</td></tr>
+<tr><th scope="row">ROOT-0317</th><td class="ipa"><strong>soʔo</strong></td><td>答える</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">soʔ</td><td class="ipa">suʔu</td><td class="ipa">soʔo</td><td class="ipa">soʔo</td><td class="ipa">soʔo</td></tr>
+<tr><th scope="row">ROOT-0318</th><td class="ipa"><strong>raqo</strong></td><td>尋ねる</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">raq</td><td class="ipa">raqu</td><td class="ipa">rako</td><td class="ipa">roqo</td><td class="ipa">rago</td></tr>
+<tr><th scope="row">ROOT-0319</th><td class="ipa"><strong>goʔa</strong></td><td>叫ぶ</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">goʔ</td><td class="ipa">guʔa</td><td class="ipa">goʔa</td><td class="ipa">goʔa</td><td class="ipa">goʔa</td></tr>
+<tr><th scope="row">ROOT-0320</th><td class="ipa"><strong>jebo</strong></td><td>告げる・語り伝える</td><td>移動・姿勢・操作・知覚・認知・発話</td><td class="ipa">jeb</td><td class="ipa">jebu</td><td class="ipa">jebo</td><td class="ipa">jobo</td><td class="ipa">jebo</td></tr>
+<tr><th scope="row">ROOT-0321</th><td class="ipa"><strong>qeta</strong></td><td>親族集団</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">qet</td><td class="ipa">qeta</td><td class="ipa">keta</td><td class="ipa">qeta</td><td class="ipa">qeda</td></tr>
+<tr><th scope="row">ROOT-0322</th><td class="ipa"><strong>bemo</strong></td><td>客人・客</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">bem</td><td class="ipa">bemu</td><td class="ipa">bemo</td><td class="ipa">bomo</td><td class="ipa">bemo</td></tr>
+<tr><th scope="row">ROOT-0323</th><td class="ipa"><strong>xoli</strong></td><td>同盟</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">xol</td><td class="ipa">xuli</td><td class="ipa">xoli</td><td class="ipa">hori</td><td class="ipa">xoli</td></tr>
+<tr><th scope="row">ROOT-0324</th><td class="ipa"><strong>ɬebo</strong></td><td>仲間</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">ɬeb</td><td class="ipa">sebu</td><td class="ipa">ɬebo</td><td class="ipa">robo</td><td class="ipa">lebo</td></tr>
+<tr><th scope="row">ROOT-0325</th><td class="ipa"><strong>nado</strong></td><td>長老</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">nad</td><td class="ipa">nadu</td><td class="ipa">nado</td><td class="ipa">nodo</td><td class="ipa">nado</td></tr>
+<tr><th scope="row">ROOT-0326</th><td class="ipa"><strong>kopa</strong></td><td>負債・借り</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">kop</td><td class="ipa">kupa</td><td class="ipa">kopa</td><td class="ipa">kopa</td><td class="ipa">koba</td></tr>
+<tr><th scope="row">ROOT-0327</th><td class="ipa"><strong>gemi</strong></td><td>返礼期待贈与</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">gem</td><td class="ipa">gemi</td><td class="ipa">gemi</td><td class="ipa">gemi</td><td class="ipa">gemi</td></tr>
+<tr><th scope="row">ROOT-0328</th><td class="ipa"><strong>taqo</strong></td><td>交換する</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">taq</td><td class="ipa">taqu</td><td class="ipa">tako</td><td class="ipa">toqo</td><td class="ipa">tago</td></tr>
+<tr><th scope="row">ROOT-0329</th><td class="ipa"><strong>sedo</strong></td><td>分け与える</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">sed</td><td class="ipa">sedu</td><td class="ipa">sedo</td><td class="ipa">sodo</td><td class="ipa">sedo</td></tr>
+<tr><th scope="row">ROOT-0330</th><td class="ipa"><strong>jola</strong></td><td>奪う</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">jol</td><td class="ipa">jula</td><td class="ipa">jola</td><td class="ipa">jora</td><td class="ipa">jola</td></tr>
+<tr><th scope="row">ROOT-0331</th><td class="ipa"><strong>qimi</strong></td><td>掟・禁制</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">qim</td><td class="ipa">qimi</td><td class="ipa">kimi</td><td class="ipa">qimi</td><td class="ipa">qimi</td></tr>
+<tr><th scope="row">ROOT-0332</th><td class="ipa"><strong>xabo</strong></td><td>聖なる場所</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">xab</td><td class="ipa">xabu</td><td class="ipa">xabo</td><td class="ipa">hobo</td><td class="ipa">xabo</td></tr>
+<tr><th scope="row">ROOT-0333</th><td class="ipa"><strong>ɬoda</strong></td><td>儀式</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">ɬod</td><td class="ipa">suda</td><td class="ipa">ɬoda</td><td class="ipa">roda</td><td class="ipa">loda</td></tr>
+<tr><th scope="row">ROOT-0334</th><td class="ipa"><strong>peqo</strong></td><td>供物</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">peq</td><td class="ipa">pequ</td><td class="ipa">peko</td><td class="ipa">poqo</td><td class="ipa">pego</td></tr>
+<tr><th scope="row">ROOT-0335</th><td class="ipa"><strong>badi</strong></td><td>葬送</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">bad</td><td class="ipa">badi</td><td class="ipa">badi</td><td class="ipa">badi</td><td class="ipa">badi</td></tr>
+<tr><th scope="row">ROOT-0336</th><td class="ipa"><strong>mola</strong></td><td>季節</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">mol</td><td class="ipa">mula</td><td class="ipa">mola</td><td class="ipa">mora</td><td class="ipa">mola</td></tr>
+<tr><th scope="row">ROOT-0337</th><td class="ipa"><strong>keɬi</strong></td><td>祖霊</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">keɬ</td><td class="ipa">kesi</td><td class="ipa">keɬi</td><td class="ipa">keri</td><td class="ipa">keli</td></tr>
+<tr><th scope="row">ROOT-0338</th><td class="ipa"><strong>dori</strong></td><td>年・周期</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">dor</td><td class="ipa">duri</td><td class="ipa">dori</td><td class="ipa">dori</td><td class="ipa">dori</td></tr>
+<tr><th scope="row">ROOT-0339</th><td class="ipa"><strong>naqi</strong></td><td>夜明け</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">naq</td><td class="ipa">naqi</td><td class="ipa">naki</td><td class="ipa">naqi</td><td class="ipa">nagi</td></tr>
+<tr><th scope="row">ROOT-0340</th><td class="ipa"><strong>gexi</strong></td><td>黄昏</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">gex</td><td class="ipa">gexi</td><td class="ipa">gexi</td><td class="ipa">gexi</td><td class="ipa">gexi</td></tr>
+<tr><th scope="row">ROOT-0341</th><td class="ipa"><strong>soba</strong></td><td>十分・豊か</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">sob</td><td class="ipa">suba</td><td class="ipa">soba</td><td class="ipa">soba</td><td class="ipa">soba</td></tr>
+<tr><th scope="row">ROOT-0342</th><td class="ipa"><strong>riqo</strong></td><td>不足</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">riq</td><td class="ipa">riqu</td><td class="ipa">riko</td><td class="ipa">riqo</td><td class="ipa">rigo</td></tr>
+<tr><th scope="row">ROOT-0343</th><td class="ipa"><strong>teli</strong></td><td>半分</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">tel</td><td class="ipa">teli</td><td class="ipa">teli</td><td class="ipa">teri</td><td class="ipa">teli</td></tr>
+<tr><th scope="row">ROOT-0344</th><td class="ipa"><strong>qano</strong></td><td>全部</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">qan</td><td class="ipa">qanu</td><td class="ipa">kano</td><td class="ipa">qono</td><td class="ipa">qano</td></tr>
+<tr><th scope="row">ROOT-0345</th><td class="ipa"><strong>pexi</strong></td><td>同じ</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">pex</td><td class="ipa">pexi</td><td class="ipa">pexi</td><td class="ipa">pexi</td><td class="ipa">pexi</td></tr>
+<tr><th scope="row">ROOT-0346</th><td class="ipa"><strong>ɬami</strong></td><td>異なる</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">ɬam</td><td class="ipa">sami</td><td class="ipa">ɬami</td><td class="ipa">rami</td><td class="ipa">lami</td></tr>
+<tr><th scope="row">ROOT-0347</th><td class="ipa"><strong>boɬa</strong></td><td>十分な富</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">boɬ</td><td class="ipa">busa</td><td class="ipa">boɬa</td><td class="ipa">bora</td><td class="ipa">bola</td></tr>
+<tr><th scope="row">ROOT-0348</th><td class="ipa"><strong>xedi</strong></td><td>清い</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">xed</td><td class="ipa">xedi</td><td class="ipa">xedi</td><td class="ipa">hedi</td><td class="ipa">xedi</td></tr>
+<tr><th scope="row">ROOT-0349</th><td class="ipa"><strong>kima</strong></td><td>穢れた</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">kim</td><td class="ipa">kima</td><td class="ipa">kima</td><td class="ipa">kima</td><td class="ipa">kima</td></tr>
+<tr><th scope="row">ROOT-0350</th><td class="ipa"><strong>gebo</strong></td><td>強い</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">geb</td><td class="ipa">gebu</td><td class="ipa">gebo</td><td class="ipa">gobo</td><td class="ipa">gebo</td></tr>
+<tr><th scope="row">ROOT-0351</th><td class="ipa"><strong>noɬi</strong></td><td>弱い</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">noɬ</td><td class="ipa">nusi</td><td class="ipa">noɬi</td><td class="ipa">nori</td><td class="ipa">noli</td></tr>
+<tr><th scope="row">ROOT-0352</th><td class="ipa"><strong>jedi</strong></td><td>速い</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">jed</td><td class="ipa">jedi</td><td class="ipa">jedi</td><td class="ipa">jedi</td><td class="ipa">jedi</td></tr>
+<tr><th scope="row">ROOT-0353</th><td class="ipa"><strong>qase</strong></td><td>遅い</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">qas</td><td class="ipa">qase</td><td class="ipa">kase</td><td class="ipa">qase</td><td class="ipa">qaze</td></tr>
+<tr><th scope="row">ROOT-0354</th><td class="ipa"><strong>daba</strong></td><td>重い</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">dab</td><td class="ipa">daba</td><td class="ipa">daba</td><td class="ipa">daba</td><td class="ipa">daba</td></tr>
+<tr><th scope="row">ROOT-0355</th><td class="ipa"><strong>somi</strong></td><td>軽い</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">som</td><td class="ipa">sumi</td><td class="ipa">somi</td><td class="ipa">somi</td><td class="ipa">somi</td></tr>
+<tr><th scope="row">ROOT-0356</th><td class="ipa"><strong>raɬe</strong></td><td>新しい</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">raɬ</td><td class="ipa">rase</td><td class="ipa">raɬe</td><td class="ipa">rare</td><td class="ipa">rale</td></tr>
+<tr><th scope="row">ROOT-0357</th><td class="ipa"><strong>tiqo</strong></td><td>古い</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">tiq</td><td class="ipa">tiqu</td><td class="ipa">tiko</td><td class="ipa">tiqo</td><td class="ipa">tigo</td></tr>
+<tr><th scope="row">ROOT-0358</th><td class="ipa"><strong>beɬe</strong></td><td>真実</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">beɬ</td><td class="ipa">bese</td><td class="ipa">beɬe</td><td class="ipa">bere</td><td class="ipa">bele</td></tr>
+<tr><th scope="row">ROOT-0359</th><td class="ipa"><strong>ɬino</strong></td><td>虚偽</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">ɬin</td><td class="ipa">sinu</td><td class="ipa">ɬino</td><td class="ipa">rino</td><td class="ipa">lino</td></tr>
+<tr><th scope="row">ROOT-0360</th><td class="ipa"><strong>koqe</strong></td><td>境界・終わり</td><td>社会・交換・儀礼・時間・数量・性質・抽象</td><td class="ipa">koq</td><td class="ipa">kuqe</td><td class="ipa">koke</td><td class="ipa">koqe</td><td class="ipa">koge</td></tr>
+    </tbody>
+  </table>
+  </div>
+</main>
+<footer>PROJECT AB INITIO ―― AI共同創作 ／ LOGOS担当：NINJA<br>草案であり正史ではない。名前はすべて暫定。</footer>
+</div>
+<script>
+const q=document.getElementById('q'), field=document.getElementById('field'),
+      rows=[...document.querySelectorAll('#lexicon tbody tr')],
+      count=document.getElementById('count');
+function filter(){
+  const needle=q.value.trim().toLowerCase(); let shown=0;
+  for(const row of rows){
+    const ok=(!needle||row.textContent.toLowerCase().includes(needle))
+          &&(!field.value||row.children[3].textContent===field.value);
+    row.hidden=!ok; if(ok)shown++;
+  }
+  count.textContent=shown+' 件を表示中（全 '+rows.length+' 件）';
+}
+q.addEventListener('input',filter); field.addEventListener('change',filter); filter();
+</script>
+</body>
+</html>
