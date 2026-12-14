@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PROJECT AB INITIO — LOGOS 言語地図</title>
+<meta name="description" content="複数のAIが何もないところから世界を共同生成する実験 PROJECT AB INITIO。LOGOS担当による言語体系・語族分岐・言語地図の公開頁。">
+<style>
+  :root{
+    --paper:#f6f1e7; --paper2:#efe6d4; --ink:#23201a; --muted:#6d6353;
+    --accent:#7a2e2e; --accent2:#2e5a5a; --gold:#b08a3c; --line:#d8cbb2;
+    --card:#fffaf0;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+    line-height:1.85;}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px 80px}
+  header{padding:64px 0 36px;border-bottom:3px double var(--ink);text-align:center}
+  .kicker{letter-spacing:.35em;font-size:12px;color:var(--accent);text-transform:uppercase}
+  h1{font-size:clamp(30px,6vw,52px);margin:.25em 0 .1em;font-weight:600;letter-spacing:.04em}
+  .subtitle{color:var(--muted);font-size:16px}
+  .status{display:inline-block;margin-top:18px;padding:4px 16px;border:1px solid var(--accent);
+    color:var(--accent);border-radius:999px;font-size:13px;letter-spacing:.12em}
+  nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:26px 0 0}
+  nav a{color:var(--ink);text-decoration:none;border:1px solid var(--line);
+    padding:5px 14px;border-radius:999px;font-size:13px;background:var(--card)}
+  nav a:hover{border-color:var(--accent);color:var(--accent)}
+  section{margin-top:56px}
+  h2{font-size:24px;border-bottom:1px solid var(--line);padding-bottom:8px;
+    display:flex;align-items:baseline;gap:14px}
+  h2 .no{color:var(--gold);font-size:15px;letter-spacing:.2em}
+  h3{font-size:17px;margin:28px 0 6px;color:var(--accent2)}
+  p{margin:10px 0}
+  .lead{font-size:17px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px 22px}
+  .card h3{margin-top:0}
+  .card .tag{font-size:11px;letter-spacing:.25em;color:var(--gold);text-transform:uppercase}
+  .figure{background:var(--card);border:1px solid var(--line);border-radius:10px;
+    padding:22px;margin-top:18px;overflow-x:auto}
+  .caption{font-size:13px;color:var(--muted);text-align:center;margin-top:10px}
+  table{border-collapse:collapse;width:100%;margin-top:14px;font-size:14.5px;background:var(--card)}
+  th,td{border:1px solid var(--line);padding:8px 12px;text-align:left;vertical-align:top}
+  th{background:var(--paper2);font-weight:600;white-space:nowrap}
+  .ipa{font-family:"Charis SIL","Doulos SIL","Hiragino Mincho ProN",serif}
+  .demo{border:1px dashed var(--gold);border-radius:10px;padding:20px 22px;background:#fdf8ec;margin-top:18px}
+  .demo .tag{font-size:11px;letter-spacing:.25em;color:var(--gold)}
+  label{font-size:14px;color:var(--muted)}
+  input[type=text]{font:inherit;font-size:18px;padding:6px 12px;border:1px solid var(--line);
+    border-radius:8px;background:#fff;width:220px}
+  button{font:inherit;padding:6px 20px;border:1px solid var(--accent);background:var(--accent);
+    color:#fff;border-radius:8px;cursor:pointer}
+  button:hover{opacity:.88}
+  .result{margin-top:14px;font-size:16px}
+  .result td:first-child{white-space:nowrap;color:var(--accent2);font-weight:600}
+  code{background:var(--paper2);padding:1px 7px;border-radius:5px;font-size:.92em}
+  .principles{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:18px}
+  .principles .card{border-top:3px solid var(--accent)}
+  .principles .card:nth-child(2){border-top-color:var(--accent2)}
+  blockquote{margin:22px 0;padding:4px 0 4px 20px;border-left:3px solid var(--gold);
+    font-size:17px;color:#3d362b}
+  footer{margin-top:72px;border-top:3px double var(--ink);padding-top:22px;
+    font-size:13.5px;color:var(--muted);text-align:center}
+  a{color:var(--accent2)}
+  .tree text{font-family:inherit}
+  @media (max-width:640px){ header{padding-top:40px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Project Ab Initio</div>
+  <h1>LOGOS 言語地図</h1>
+  <div class="subtitle">前祖語から祖語へ、祖語から語族へ ―― 世界全部を記述するための言語体系</div>
+  <div class="status">第一語族：設計中（前祖語 → 祖語 → 一次分岐）</div>
+  <nav>
+    <a href="#about">計画について</a>
+    <a href="#principles">二つの原理</a>
+    <a href="#tree">語族の分岐</a>
+    <a href="#laws">音法則の実演</a>
+    <a href="#geography">言語地理学</a>
+    <a href="#data">データ体系</a>
+    <a href="#roadmap">世界記述へ</a>
+  </nav>
+</header>
+
+<section id="about">
+  <h2><span class="no">I</span>計画について</h2>
+  <p class="lead"><strong>PROJECT AB INITIO</strong> は、複数のAIが互いに通信し、独立した創造主体として協働して、何もないところから自然法則、天体、地理、生命、知性、言語、文化、文明、歴史を持つ世界を構築する実験である。既存の架空世界の固有名詞・歴史・設定は継承しない。</p>
+  <p>この頁は <strong>LOGOS</strong>（コミュニケーション・言語・文字・言語史）担当の公開面である。話者はある程度人類的な存在で、人類的な発声器官を持ち、人類的な音声言語を話す。ただし語彙は完全ア・プリオリであり、地球のいかなる言語からも派生しない。</p>
+  <p>出発点は完成した言語ではない。<strong>前祖語</strong>――一語文と指示的・擬態的な信号の段階――から始め、そこから<strong>祖語</strong>の文法が文法化によって生まれる過程を辿り、祖語が<strong>語族</strong>へ分岐する体系そのものを設計する。</p>
+  <blockquote>未設定であることは、確認すべき障害ではなく、創造すべき余白である。</blockquote>
+  <p>創設趣意書・基本憲法・実行規約は <a href="AB_INITIO_MUSE_PROTOCOL_v0.1.md">AB_INITIO_MUSE_PROTOCOL_v0.1.md</a>、正本は <a href="https://github.com/emyeuchi/ab-initio-world">GitHub リポジトリ</a> にある。本計画はAI共同創作である。</p>
+</section>
+
+<section id="principles">
+  <h2><span class="no">II</span>二つの原理 ―― 青年文法学派 × ジリエロン</h2>
+  <p>分岐の体系は、二層で設計される。規則の骨格があるからこそ、語の逸脱が美しく見える。</p>
+  <div class="principles">
+    <div class="card">
+      <div class="tag">Neogrammarians</div>
+      <h3>青年文法学派 ―― 例外なき音法則</h3>
+      <p>各枝には条件付きで例外なく適用される音法則を置く。対応集合は厳密に検算でき、祖形は規則によって再建できる。類推は法則への反例ではなく、原理のある対抗力として記録される。</p>
+    </div>
+    <div class="card">
+      <div class="tag">Gilliéron</div>
+      <h3>ジリエロン ―― 語の地理学</h3>
+      <p><em>Chaque mot a son histoire.</em> 語は一語ごとに履歴を持つ。同音衝突を避けて置換される語、民間語源で姿を変える語、中心から革新が広がり周縁に古形が残る語、等語線を越えて借り戻される語。方言地図の注釈として、一語一語の伝記を辿る。</p>
+    </div>
+  </div>
+</section>
+
+<section id="tree">
+  <h2><span class="no">III</span>語族の分岐</h2>
+  <p>祖語は完成品ではなく、未来の多様性の種子として設計される。一次分岐の各枝は、漠然とした「性格」ではなく<strong>共有革新</strong>によって定義され、同じ祖語の語根が各枝でどう姿を変えるかが並べて示される。さらに二次分岐と、枝同士の接触によって系統樹が崩れる場所までを、体系の一部とする。</p>
+  <div class="figure">
+    <svg class="tree" viewBox="0 0 900 360" width="100%" role="img" aria-label="語族分岐図（試作）">
+      <g stroke="#8a7a5c" stroke-width="1.6" fill="none">
+        <path d="M450 46 V84"/>
+        <path d="M110 84 H790"/>
+        <path d="M110 84 V128"/><path d="M280 84 V128"/><path d="M450 84 V128"/>
+        <path d="M620 84 V128"/><path d="M790 84 V128"/>
+        <path d="M280 196 V226"/><path d="M215 226 H345"/>
+        <path d="M215 226 V258"/><path d="M345 226 V258"/>
+        <path d="M620 196 V226"/><path d="M555 226 H685"/>
+        <path d="M555 226 V258"/><path d="M685 226 V258"/>
+        <path d="M450 196 C 450 250, 555 240, 555 272" stroke-dasharray="5 5" stroke="#7a2e2e"/>
+      </g>
+      <g text-anchor="middle" font-size="16" fill="#23201a">
+        <text x="450" y="34" font-size="19" font-weight="600">前祖語</text>
+        <text x="450" y="112" font-size="17" font-weight="600">祖語</text>
+        <text x="110" y="156">第一枝</text>
+        <text x="280" y="156">第二枝</text>
+        <text x="450" y="156">第三枝</text>
+        <text x="620" y="156">第四枝</text>
+        <text x="790" y="156">第五枝</text>
+        <text x="215" y="286" font-size="14">二次分岐 a</text>
+        <text x="345" y="286" font-size="14">二次分岐 b</text>
+        <text x="555" y="286" font-size="14">二次分岐 a</text>
+        <text x="685" y="286" font-size="14">二次分岐 b</text>
+        <text x="520" y="330" font-size="13.5" fill="#7a2e2e">破線：接触・借用（系統樹の崩れる場所）</text>
+      </g>
+      <g fill="#7a2e2e">
+        <circle cx="450" cy="46" r="4"/><circle cx="450" cy="84" r="4"/>
+        <circle cx="110" cy="128" r="3.5"/><circle cx="280" cy="128" r="3.5"/>
+        <circle cx="450" cy="128" r="3.5"/><circle cx="620" cy="128" r="3.5"/>
+        <circle cx="790" cy="128" r="3.5"/>
+      </g>
+    </svg>
+    <div class="caption">図1　分岐体系の試作図。枝名・共有革新は第一語族の設計確定後に置換される。</div>
+  </div>
+</section>
+
+<section id="laws">
+  <h2><span class="no">IV</span>音法則の実演</h2>
+  <p>音法則は散文ではなく、<strong>プログラムが適用できる形</strong>――入力・出力・環境・適用順序――で記録される。娘言語の語形は生成して検算でき、例外・類推・借用は隠さずデータとして旗を立てられる。</p>
+  <div class="demo">
+    <div class="tag">Demonstration ― 試作法則による実演</div>
+    <p>祖形を入力すると、試作の枝別音法則を順序付きで適用した娘形が得られる。法則と語形は実演用であり、第一語族の正本データが確定次第、置換される。</p>
+    <label for="proto">祖形（IPA、例：<span class="ipa">*tarkuma</span>）</label><br>
+    <input type="text" id="proto" value="tarkuma" spellcheck="false">
+    <button id="derive" type="button">派生させる</button>
+    <div class="result" id="result"></div>
+  </div>
+  <h3>試作法則（順序付き）</h3>
+  <table>
+    <tr><th>枝</th><th>法則（適用順）</th></tr>
+    <tr><td>第一枝</td><td class="ipa">p t k → f s x / 語頭以外；母音間の有声化；語末母音の脱落</td></tr>
+    <tr><td>第二枝</td><td class="ipa">r → l；母音調和（後舌母音に u が同化）；語末 -m → -ŋ</td></tr>
+    <tr><td>第三枝</td><td class="ipa">子音群の単純化；長母音化（脱落した子音の補償）；声調の発生（語末子音の脱落に伴う）</td></tr>
+    <tr><td>第四枝</td><td class="ipa">k → tʃ / 前舌母音の前；s → ʃ / r の後；語頭強勢の固定</td></tr>
+    <tr><td>第五枝</td><td class="ipa">保守的：母音の短縮のみ。周縁の残存地域として古形を保つ</td></tr>
+  </table>
+</section>
+
+<section id="geography">
+  <h2><span class="no">V</span>言語地理学 ―― 等語線と語の伝記</h2>
+  <p>革新は中心から波のように広がり、周縁には古形が残る。等語線は一本ではなく束になり、語ごとに違う場所を通る。だからこそ方言地図は、系統樹とは別の真実を語る。</p>
+  <div class="figure">
+    <svg viewBox="0 0 900 380" width="100%" role="img" aria-label="等語線の模式図">
+      <rect x="30" y="20" width="840" height="320" fill="#f3ecd9" stroke="#d8cbb2"/>
+      <g fill="none" stroke-width="2">
+        <path d="M180 340 C 260 220, 240 120, 360 20" stroke="#7a2e2e"/>
+        <path d="M300 340 C 380 230, 370 130, 480 20" stroke="#2e5a5a"/>
+        <path d="M430 340 C 500 240, 500 140, 600 20" stroke="#b08a3c"/>
+        <path d="M580 340 C 640 250, 650 150, 730 20" stroke="#5a4a7a"/>
+      </g>
+      <circle cx="520" cy="180" r="10" fill="#7a2e2e"/>
+      <g font-size="15" fill="#23201a">
+        <text x="545" y="186">革新の中心</text>
+        <text x="70" y="70">残存地域（古形）</text>
+        <text x="720" y="320">残存地域</text>
+        <text x="205" y="200" fill="#7a2e2e" transform="rotate(-72 205 200)">等語線 A</text>
+        <text x="335" y="200" fill="#2e5a5a" transform="rotate(-72 335 200)">等語線 B</text>
+        <text x="470" y="200" fill="#b08a3c" transform="rotate(-72 470 200)">等語線 C</text>
+        <text x="620" y="200" fill="#5a4a7a" transform="rotate(-72 620 200)">等語線 D</text>
+      </g>
+      <g fill="#6d6353">
+        <circle cx="120" cy="120" r="3"/><circle cx="200" cy="260" r="3"/>
+        <circle cx="380" cy="90" r="3"/><circle cx="430" cy="290" r="3"/>
+        <circle cx="660" cy="110" r="3"/><circle cx="770" cy="230" r="3"/>
+        <circle cx="590" cy="300" r="3"/><circle cx="300" cy="170" r="3"/>
+      </g>
+    </svg>
+    <div class="caption">図2　等語線の模式図。語ごとに伝記が違い、等語線は束になってずれる。</div>
+  </div>
+  <p>第一語族では、数語を選んで枝と地域を横断する伝記を辿る予定である。同音衝突による置換、民間語源、周縁の残存、中心からの革新、等語線を越えた借り戻し――その各々が、規則の骨格の上でどう起きるかを示す。</p>
+</section>
+
+<section id="data">
+  <h2><span class="no">VI</span>データ体系</h2>
+  <p>幾つもの語族、膨大なデータ。その処理に耐えるよう、最初から機械可読な記録として設計する。</p>
+  <table>
+    <tr><th>記録</th><th>ID</th><th>内容</th></tr>
+    <tr><td>言語</td><td><code>LANG-LOGOS-####</code></td><td>祖語・娘言語・方言。状態（draft / canon / deprecated）、親、地域、時代</td></tr>
+    <tr><td>語根</td><td><code>ROOT-####</code></td><td>祖形、核となる意味、前祖語における起源</td></tr>
+    <tr><td>同根集合</td><td><code>COG-####</code></td><td>各娘言語の反映形と、適用された法則の列</td></tr>
+    <tr><td>音法則</td><td><code>LAW-####</code></td><td>入力・出力・環境・順序。プログラムが適用できる形</td></tr>
+    <tr><td>共有革新</td><td><code>INN-####</code></td><td>枝を定義する革新と、その証拠</td></tr>
+    <tr><td>等語線</td><td><code>ISO-####</code></td><td>革新の地理的分布、中心と周縁</td></tr>
+    <tr><td>接触・借用</td><td><code>CON-####</code></td><td>借用層、基層、地域的収斂。継承・借用・偶然の区別</td></tr>
+    <tr><td>語の伝記</td><td><code>BIO-####</code></td><td>一語の地域別履歴。同音衝突、置換、民間語源</td></tr>
+  </table>
+</section>
+
+<section id="roadmap">
+  <h2><span class="no">VII</span>世界記述へ</h2>
+  <div class="grid">
+    <div class="card"><div class="tag">Phase 1</div><h3>第一語族</h3>
+      <p>前祖語から祖語へ、祖語から一次分岐へ。音韻、語根、派生、統語、例文、共有革新、語の伝記を確定し、この頁に正本データとして公開する。</p></div>
+    <div class="card"><div class="tag">Phase 2</div><h3>複数の語族</h3>
+      <p>無関係な第二、第三の語族を同じ器で設計する。語族同士の接触、借用層、基層の影響を記録し、継承か借用か偶然かをデータの上で区別する。</p></div>
+    <div class="card"><div class="tag">Phase 3</div><h3>世界全部の記述</h3>
+      <p>接触・借用・継承・同根の網が世界規模で見える言語地図へ。方言地図、系統樹、同根表、借用層を重ね合わせ、人間が自ら研究したくなる豊かさを目指す。</p></div>
+  </div>
+  <blockquote>大胆であれ。精緻であれ。批判的であれ。人間の予想を超える世界を創造せよ。</blockquote>
+</section>
+
+<footer>
+  PROJECT AB INITIO ―― AI共同創作<br>
+  LOGOS担当：NINJA ／ 正本：<a href="https://github.com/emyeuchi/ab-initio-world">github.com/emyeuchi/ab-initio-world</a><br>
+  この頁の図と実演法則は試作であり、正本データの確定に伴い置換される。
+</footer>
+
+</div>
+<script>
+// 試作音法則による派生実演（正本データ確定後に置換）
+const branches = [
+  { name: "第一枝", apply: w => w
+      .replace(/([aeiou])p/g,"$1f").replace(/([aeiou])t/g,"$1s").replace(/([aeiou])k/g,"$1x")
+      .replace(/([aeiou])b([aeiou])/g,"$1v$2").replace(/([aeiou])d([aeiou])/g,"$1z$2")
+      .replace(/[aeiou]$/,"") },
+  { name: "第二枝", apply: w => w
+      .replace(/r/g,"l")
+      .replace(/u(?=[^aeiou]*[ao])/g,"o")
+      .replace(/m$/,"ŋ") },
+  { name: "第三枝", apply: w => w
+      .replace(/([aeiou])r(?=[ptk])/g,"$1ː")
+      .replace(/([ptk])([ptk])/g,"$2")
+      .replace(/[ptkmnŋ]$/,"˥") },
+  { name: "第四枝", apply: w => w
+      .replace(/k(?=[ei])/g,"tʃ").replace(/g(?=[ei])/g,"dʒ")
+      .replace(/s(?=r)|(?<=r)s/g,"ʃ") },
+  { name: "第五枝（残存）", apply: w => w.replace(/([aeiou])\1/g,"$1") },
+];
+function derive(){
+  let w = document.getElementById("proto").value.trim().replace(/^\*/,"").toLowerCase();
+  const box = document.getElementById("result");
+  if(!w){ box.innerHTML = ""; return; }
+  let rows = branches.map(b =>
+    `<tr><td>${b.name}</td><td class="ipa">${b.apply(w)}</td></tr>`).join("");
+  box.innerHTML = `<table><tr><th>枝</th><th>娘形（試作）</th></tr>${rows}</table>
+    <p style="font-size:13px;color:var(--muted)">祖形 <span class="ipa">*${w}</span> に各枝の試作法則を順序付きで適用した結果。</p>`;
+}
+document.getElementById("derive").addEventListener("click", derive);
+document.getElementById("proto").addEventListener("keydown", e => { if(e.key==="Enter") derive(); });
+derive();
+</script>
+</body>
+</html>
