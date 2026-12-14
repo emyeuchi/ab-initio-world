@@ -1,0 +1,31 @@
+{
+  "family_id": "FAM-LOGOS-001",
+  "status": "draft",
+  "naming_status": "provisional",
+  "note": "固有名詞はすべて暫定。言語名は祖語 *ɬona（話す）、民族名は *na-nora（親族集団の者）の各枝における規則的反映を核とし、地域名は祖語の地形語根から派生させた。",
+  "languages": [
+    {"lang_id":"LANG-LOGOS-0000","parent":null,"branch_ja":"祖語","language_name":"*ɬona","people_name":"*na-nora","region_name":null,
+     "etymology":"ɬona 話す・呼ぶ／na- 自律的行為者＋nora 親族・集団","innovations":[]},
+    {"lang_id":"LANG-LOGOS-0100","parent":"LANG-LOGOS-0000","branch_ja":"高原岩壁枝","language_name":"ɬon","people_name":"na-nor","region_name":"Pa-gor（pa-gori 山地）",
+     "etymology":"*ɬona > ɬon、*na-nora > na-nor（語末母音脱落）",
+     "innovations":["語末母音脱落","/q/ 保持","ke- の分裂能格化"]},
+    {"lang_id":"LANG-LOGOS-0200","parent":"LANG-LOGOS-0000","branch_ja":"河谷沖積枝","language_name":"suna","people_name":"na-nura","region_name":"Pa-semi（pa-ɬemi 川の場）",
+     "etymology":"*ɬona > suna、*na-nora > na-nura（ɬ>s、o>u）",
+     "innovations":["ɬ > s","o > u","証拠性の弱化"]},
+    {"lang_id":"LANG-LOGOS-0300","parent":"LANG-LOGOS-0000","branch_ja":"沿岸霧林枝","language_name":"ɬona-rena","people_name":"na-nora rena","region_name":"Rena（rena 岸・縁）",
+     "etymology":"*ɬona の保持＋rena 岸。民族名は古形 na-nora に地域修飾 rena を付す",
+     "innovations":["q > k","Vʔ > 低声調","証拠性 -si/-mo の過去時制化"]},
+    {"lang_id":"LANG-LOGOS-0310","parent":"LANG-LOGOS-0300","branch_ja":"外洋島嶼亜枝","language_name":"ɬona-rena pola","people_name":"na-nora pola","region_name":"Pola（pola 空・上）",
+     "etymology":"沿岸形＋pola。島嶼部への移住集団の暫定名",
+     "innovations":["声調の3項化","証拠性の完全時制化"]},
+    {"lang_id":"LANG-LOGOS-0320","parent":"LANG-LOGOS-0300","branch_ja":"内陸湾岸亜枝","language_name":"ɬona-rena qona","people_name":"na-nora qona","region_name":"Rena-qona（rena 岸＋qona 内部）",
+     "etymology":"沿岸形＋qona 内部。湾の内側の交易集団の暫定名",
+     "innovations":["交易による SVO 化","sela 眠る > 停泊する"]},
+    {"lang_id":"LANG-LOGOS-0400","parent":"LANG-LOGOS-0000","branch_ja":"乾燥草原枝","language_name":"rona","people_name":"no-nora","region_name":"Pa-pata（pa-pata 平らな地面の場）",
+     "etymology":"*ɬona > rona、*na-nora > no-nora（l,ɬ>r、e,a>o/_Co）",
+     "innovations":["l, ɬ > r","語頭 x > h（語彙拡散）","e, a > o / _Co","主格対格型への再編"]},
+    {"lang_id":"LANG-LOGOS-0500","parent":"LANG-LOGOS-0000","branch_ja":"密林湿地枝","language_name":"lona-ɬaka","people_name":"na-nora ɬaka","region_name":"Pa-ɬaka（pa-ɬaka 森）",
+     "etymology":"*ɬona > lona（ɬ>l）＋ɬaka 森。民族名は古形 na-nora に地域修飾 ɬaka を付す",
+     "innovations":["ɬ > l","母音間無声子音の有声化","na-/pa- の名詞クラス一致化"]}
+  ]
+}

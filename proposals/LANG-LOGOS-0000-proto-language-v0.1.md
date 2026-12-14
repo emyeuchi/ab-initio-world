@@ -147,3 +147,20 @@ ID体系：FAM-LOGOS-001（第一語族）、LANG-LOGOS-0000（祖語）、LANG-
 同根集合の各反映形には status（regular / analogical / lexical_diffusion / borrowed / replaced）、適用法則列、借用元と接触出来事を記録し、例外・類推・借用を旗として明示する。第二・第三の語族は同一スキーマに格納し、語族間接触は CON の借用元／借用先に異語族IDを指定して一元管理する。継承は全法則の順序適用による予測形と実測の一致、借用は予測違反＋接触時期・文化語彙との一致、偶然類似は対応系列が反復しない孤立類似として系統分析から除外する。
 
 未解決・次段階：BIOS/COSMOS との連携、語彙300〜500への二次拡張、娘言語ごとの参照文法とテキスト集、文字体系（LOGOSの別課題）。地球的常套句の点検：文法性・一致なし、義務的時制なし、主格対格回避（いずれも娘言語での二次革新としてのみ出現）。
+
+## J. 固有名詞（すべて暫定）
+
+言語名は祖語 \*ɬona（話す・呼ぶ）、民族名は \*na-nora（親族集団の者）の各枝における規則的反映を核とする。名前そのものが同根集合であり、音法則の実演になる。地域名は祖語の地形語根から派生させた。機械可読版は [`data/languages-fam-logos-001.json`](../data/languages-fam-logos-001.json)。
+
+| 枝 | 言語名（暫定） | 民族名（暫定） | 地域名（暫定） | 名の由来 |
+|---|---|---|---|---|
+| 祖語 | \*ɬona | \*na-nora | ― | ɬona 話す／na-＋nora 親族・集団 |
+| 高原岩壁枝 | ɬon | na-nor | Pa-gor | 語末母音脱落。Pa-gor < pa-gori 山地 |
+| 河谷沖積枝 | suna | na-nura | Pa-semi | ɬ>s、o>u。Pa-semi < pa-ɬemi 川の場 |
+| 沿岸霧林枝 | ɬona-rena | na-nora rena | Rena | 古形保持＋rena 岸 |
+| 外洋島嶼亜枝 | ɬona-rena pola | na-nora pola | Pola | ＋pola 空・上 |
+| 内陸湾岸亜枝 | ɬona-rena qona | na-nora qona | Rena-qona | ＋qona 内部 |
+| 乾燥草原枝 | rona | no-nora | Pa-pata | l,ɬ>r、調和。Pa-pata < pa-pata 平らな地面の場 |
+| 密林湿地枝 | lona-ɬaka | na-nora ɬaka | Pa-ɬaka | ɬ>l＋ɬaka 森 |
+
+沿岸と密林で民族名の核 na-nora が同形なのは、共有保持であって近縁の証拠ではない。地域修飾 rena／ɬaka が日常の区別を担う、という設定自体が亜群化の教材になる。
