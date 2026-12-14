@@ -1,0 +1,1287 @@
+{
+  "family_id": "FAM-LOGOS-002",
+  "proto_language": "*Qumul",
+  "status": "draft",
+  "roots": [
+    {
+      "root_id": "ROOT2-0001",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Pʼ-K",
+      "core_gloss_ja": "1",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0002",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "G-W-L",
+      "core_gloss_ja": "2",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0003",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "D-N-Q",
+      "core_gloss_ja": "3",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0004",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "B-R-χ",
+      "core_gloss_ja": "4",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0005",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Kʼ-S-M",
+      "core_gloss_ja": "5",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0006",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "N-G-T",
+      "core_gloss_ja": "6",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0007",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "ʃ-P-L",
+      "core_gloss_ja": "7",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0008",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Qʼ-W-R",
+      "core_gloss_ja": "8",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0009",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Tʼ-B-N",
+      "core_gloss_ja": "9",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0010",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Q-R-ʃ",
+      "core_gloss_ja": "10",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0011",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "L-W-B",
+      "core_gloss_ja": "11",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0012",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "K-L-L",
+      "core_gloss_ja": "12",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0013",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "B-J-T",
+      "core_gloss_ja": "家・住居",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0014",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Qʼ-M-R",
+      "core_gloss_ja": "月・周期",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0015",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "ŋ-W-S",
+      "core_gloss_ja": "人・民",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0016",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "D-L-χ",
+      "core_gloss_ja": "頭",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0017",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "P-Tʼ-R",
+      "core_gloss_ja": "目",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0018",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "K-N-G",
+      "core_gloss_ja": "耳",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0019",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "R-P-Q",
+      "core_gloss_ja": "口",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0020",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "S-Qʼ-B",
+      "core_gloss_ja": "歯",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0021",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "M-W-χ",
+      "core_gloss_ja": "舌",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0022",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "L-H-M",
+      "core_gloss_ja": "肉・身体",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0023",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "G-S-Pʼ",
+      "core_gloss_ja": "血",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0024",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "χ-B-R",
+      "core_gloss_ja": "骨",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0025",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "W-N-D",
+      "core_gloss_ja": "手",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0026",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "T-R-G",
+      "core_gloss_ja": "足",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0027",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "M-Q-L",
+      "core_gloss_ja": "心・内臓",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0028",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Pʼ-L-N",
+      "core_gloss_ja": "皮膚",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0029",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Kʼ-W-B",
+      "core_gloss_ja": "毛",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0030",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "H-G-R",
+      "core_gloss_ja": "息",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0031",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "ʃ-M-K",
+      "core_gloss_ja": "母",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0032",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Q-M-L",
+      "core_gloss_ja": "父・長老",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0033",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "D-W-R",
+      "core_gloss_ja": "子",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0034",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "G-B-L",
+      "core_gloss_ja": "兄姉",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0035",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "N-S-P",
+      "core_gloss_ja": "弟妹",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0036",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "B-Kʼ-L",
+      "core_gloss_ja": "伴侶",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0037",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "R-G-W",
+      "core_gloss_ja": "客人",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0038",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Tʼ-M-S",
+      "core_gloss_ja": "死",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0039",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "χ-W-L",
+      "core_gloss_ja": "生",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0040",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "P-R-D",
+      "core_gloss_ja": "病い",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0041",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "M-W-L",
+      "core_gloss_ja": "大河",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0042",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "R-B-χ",
+      "core_gloss_ja": "川岸",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0043",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Tʼ-L-M",
+      "core_gloss_ja": "氾濫原",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0044",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "G-R-ʃ",
+      "core_gloss_ja": "丘",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0045",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Pʼ-R-Q",
+      "core_gloss_ja": "岩・崖",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0046",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "K-W-S",
+      "core_gloss_ja": "砂州",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0047",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "D-Qʼ-L",
+      "core_gloss_ja": "沼",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0048",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "ŋ-R-B",
+      "core_gloss_ja": "泉",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0049",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "ʃ-W-T",
+      "core_gloss_ja": "雨",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0050",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "χ-L-P",
+      "core_gloss_ja": "嵐",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0051",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "M-S-R",
+      "core_gloss_ja": "霧",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0052",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "L-Qʼ-N",
+      "core_gloss_ja": "風",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0053",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "B-Tʼ-K",
+      "core_gloss_ja": "太陽",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0054",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Qʼ-L-B",
+      "core_gloss_ja": "月光",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0055",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "R-ŋ-G",
+      "core_gloss_ja": "星",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0056",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "T-S-M",
+      "core_gloss_ja": "夜",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0057",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Kʼ-R-P",
+      "core_gloss_ja": "昼",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0058",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "P-L-χ",
+      "core_gloss_ja": "季節",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0059",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "D-W-S",
+      "core_gloss_ja": "水・流れる",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0060",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "G-Qʼ-R",
+      "core_gloss_ja": "深い水",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0061",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "ʃ-B-L",
+      "core_gloss_ja": "浅瀬",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0062",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "M-R-Tʼ",
+      "core_gloss_ja": "泥",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0063",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "K-S-ŋ",
+      "core_gloss_ja": "葦",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0064",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Pʼ-G-R",
+      "core_gloss_ja": "樹木",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0065",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "T-L-B",
+      "core_gloss_ja": "葉",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0066",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Qʼ-S-R",
+      "core_gloss_ja": "根",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0067",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "R-W-Kʼ",
+      "core_gloss_ja": "穀物様植物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0068",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "B-χ-L",
+      "core_gloss_ja": "果実",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0069",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "D-R-M",
+      "core_gloss_ja": "種",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0070",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "ŋ-Pʼ-S",
+      "core_gloss_ja": "魚類",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0071",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "ʃ-Qʼ-T",
+      "core_gloss_ja": "鳥類",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0072",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Kʼ-L-R",
+      "core_gloss_ja": "獣",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0073",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "P-T-χ",
+      "core_gloss_ja": "蛇様",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0074",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "G-W-B",
+      "core_gloss_ja": "虫",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0075",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Tʼ-R-S",
+      "core_gloss_ja": "卵",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0076",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "M-L-Qʼ",
+      "core_gloss_ja": "羽",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0077",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "R-B-D",
+      "core_gloss_ja": "角",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0078",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Q-S-Pʼ",
+      "core_gloss_ja": "尾",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0079",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "L-Tʼ-G",
+      "core_gloss_ja": "巣",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0080",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "χ-M-R",
+      "core_gloss_ja": "群れ",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0081",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Kʼ-T-M",
+      "core_gloss_ja": "切る",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0082",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "N-B-R",
+      "core_gloss_ja": "与える",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0083",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "W-S-M",
+      "core_gloss_ja": "眠る",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0084",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Qʼ-L-M",
+      "core_gloss_ja": "飲む",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0085",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "ʃ-R-Q",
+      "core_gloss_ja": "探す",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0086",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Pʼ-R-D",
+      "core_gloss_ja": "作る",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0087",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "D-Kʼ-S",
+      "core_gloss_ja": "壊す",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0088",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "R-ʃ-T",
+      "core_gloss_ja": "見る",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0089",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "S-M-ŋ",
+      "core_gloss_ja": "聞く",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0090",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Q-W-L",
+      "core_gloss_ja": "言う",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0091",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "M-D-ʃ",
+      "core_gloss_ja": "知る",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0092",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "L-ʃ-K",
+      "core_gloss_ja": "忘れる",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0093",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Tʼ-Qʼ-B",
+      "core_gloss_ja": "行く",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0094",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "B-R-D",
+      "core_gloss_ja": "来る",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0095",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "G-L-S",
+      "core_gloss_ja": "座る",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0096",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "P-S-R",
+      "core_gloss_ja": "立つ",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0097",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Kʼ-M-T",
+      "core_gloss_ja": "掴む",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0098",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "R-D-χ",
+      "core_gloss_ja": "放す",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0099",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "D-Pʼ-Q",
+      "core_gloss_ja": "押す",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0100",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "ʃ-L-B",
+      "core_gloss_ja": "引く",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0101",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "M-Tʼ-R",
+      "core_gloss_ja": "運ぶ",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0102",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Qʼ-B-S",
+      "core_gloss_ja": "投げる",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0103",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "T-R-ŋ",
+      "core_gloss_ja": "結ぶ",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0104",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "L-Q-S",
+      "core_gloss_ja": "解く",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0105",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "B-ʃ-R",
+      "core_gloss_ja": "開ける",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0106",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "K-G-Tʼ",
+      "core_gloss_ja": "閉じる",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0107",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Pʼ-S-L",
+      "core_gloss_ja": "注ぐ",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0108",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "D-R-Kʼ",
+      "core_gloss_ja": "満たす",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0109",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "ʃ-M-D",
+      "core_gloss_ja": "嗅ぐ",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0110",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Tʼ-L-Q",
+      "core_gloss_ja": "味わう",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0111",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "R-Kʼ-B",
+      "core_gloss_ja": "触れる",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0112",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "M-ʃ-G",
+      "core_gloss_ja": "考える",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0113",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Q-D-R",
+      "core_gloss_ja": "企てる",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0114",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "L-B-χ",
+      "core_gloss_ja": "迷う",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0115",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "G-S-D",
+      "core_gloss_ja": "疑う",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0116",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Pʼ-T-R",
+      "core_gloss_ja": "信じる",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0117",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "D-ʃ-M",
+      "core_gloss_ja": "夢見る",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0118",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "ʃ-Qʼ-L",
+      "core_gloss_ja": "呼ぶ",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0119",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "T-B-ʃ",
+      "core_gloss_ja": "誓う",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0120",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "R-M-D",
+      "core_gloss_ja": "答える",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0121",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Qʼ-D-B",
+      "core_gloss_ja": "石刃",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0122",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "T-S-Kʼ",
+      "core_gloss_ja": "斧",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0123",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Pʼ-R-M",
+      "core_gloss_ja": "網",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0124",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "D-L-B",
+      "core_gloss_ja": "舟",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0125",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Kʼ-S-R",
+      "core_gloss_ja": "家屋",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0126",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "M-Tʼ-P",
+      "core_gloss_ja": "屋根",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0127",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "ʃ-B-Q",
+      "core_gloss_ja": "壁",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0128",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "R-Qʼ-L",
+      "core_gloss_ja": "柱",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0129",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "B-D-ʃ",
+      "core_gloss_ja": "衣服",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0130",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Q-L-M",
+      "core_gloss_ja": "帽子",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0131",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Tʼ-P-S",
+      "core_gloss_ja": "履物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0132",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "P-S-Qʼ",
+      "core_gloss_ja": "袋",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0133",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "D-ʃ-R",
+      "core_gloss_ja": "紐",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0134",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "K-R-B",
+      "core_gloss_ja": "針",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0135",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "ʃ-Tʼ-L",
+      "core_gloss_ja": "器",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0136",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "M-Q-S",
+      "core_gloss_ja": "壺",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0137",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "R-B-ʃ",
+      "core_gloss_ja": "焼き肉",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0138",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Qʼ-T-M",
+      "core_gloss_ja": "塩",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0139",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "P-L-D",
+      "core_gloss_ja": "穀物粉",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0140",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "D-S-ŋ",
+      "core_gloss_ja": "発酵飲料",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0141",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Kʼ-B-R",
+      "core_gloss_ja": "贈与",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0142",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "ʃ-M-L",
+      "core_gloss_ja": "負債",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0143",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "T-R-Qʼ",
+      "core_gloss_ja": "交換",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0144",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "M-D-B",
+      "core_gloss_ja": "掟",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0145",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Q-S-L",
+      "core_gloss_ja": "精霊",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0146",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "R-ʃ-B",
+      "core_gloss_ja": "儀礼",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0147",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "B-Qʼ-T",
+      "core_gloss_ja": "供物",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0148",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "D-M-R",
+      "core_gloss_ja": "葬送",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0149",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "K-S-Tʼ",
+      "core_gloss_ja": "火床",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0150",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Pʼ-χ-R",
+      "core_gloss_ja": "火",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0151",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "T-L-ŋ",
+      "core_gloss_ja": "灰",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0152",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "ʃ-R-D",
+      "core_gloss_ja": "炭",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0153",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "M-B-Q",
+      "core_gloss_ja": "粘土",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0154",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "R-D-L",
+      "core_gloss_ja": "木材",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0155",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "Qʼ-S-B",
+      "core_gloss_ja": "貝殻",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0156",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "D-Tʼ-R",
+      "core_gloss_ja": "骨材",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0157",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "K-B-ʃ",
+      "core_gloss_ja": "布",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0158",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "ʃ-L-M",
+      "core_gloss_ja": "編む",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0159",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "T-Qʼ-D",
+      "core_gloss_ja": "削る",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT2-0160",
+      "family_id": "FAM-LOGOS-002",
+      "lang_id": "LANG-LOGOS-1000",
+      "consonantal_root": "R-M-ʃ",
+      "core_gloss_ja": "磨く",
+      "status": "draft"
+    }
+  ]
+}
