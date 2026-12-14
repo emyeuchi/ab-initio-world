@@ -1,0 +1,46 @@
+{
+  "schema": "ab-initio-geography/0.1",
+  "status": "draft",
+  "owner": "LOGOS",
+  "note": "Schematic relative coordinates until GAIA fixes planet size and projection. x: west(-) to east(+), y: south(-) to north(+), unit: 100 km provisional. Regions are rough polygons; language points are representative locations, not borders.",
+  "unit_km_provisional": 100,
+  "regions": [
+    {"id":"GEO-0100","name":"Pa-gor","label_ja":"高原岩壁","terrain":"highland","polygon":[[-14,6],[-6,10],[2,9],[4,4],[-2,1],[-10,2]]},
+    {"id":"GEO-0200","name":"Pa-semi","label_ja":"河谷沖積平野","terrain":"river_valley","polygon":[[-2,1],[4,4],[8,1],[7,-5],[1,-6],[-3,-2]]},
+    {"id":"GEO-0300","name":"Rena","label_ja":"沿岸霧林","terrain":"coast","polygon":[[7,-5],[8,1],[12,2],[14,-3],[11,-8],[8,-8]]},
+    {"id":"GEO-0310","name":"Pola","label_ja":"外洋島嶼","terrain":"islands","polygon":[[14,-3],[19,-1],[21,-5],[17,-9],[13,-7]]},
+    {"id":"GEO-0320","name":"Pa-kona","label_ja":"内陸湾岸・交易港","terrain":"bay","polygon":[[8,-8],[11,-8],[12,-11],[8,-12],[6,-10]]},
+    {"id":"GEO-0400","name":"Pa-pata","label_ja":"乾燥草原","terrain":"steppe","polygon":[[-14,6],[-10,2],[-3,-2],[-4,-9],[-12,-10],[-16,-2]]},
+    {"id":"GEO-0500","name":"Pa-ɬaka","label_ja":"密林湿地","terrain":"jungle","polygon":[[-4,-9],[1,-6],[6,-10],[8,-12],[3,-16],[-4,-15]]}
+  ],
+  "languages": [
+    {"id":"LANG-LOGOS-0100","name":"ɬon","x":-6,"y":6,"stage":"branch"},
+    {"id":"LANG-LOGOS-0200","name":"suna","x":3,"y":-1,"stage":"branch"},
+    {"id":"LANG-LOGOS-0300","name":"ɬona-rena","x":10,"y":-3,"stage":"branch"},
+    {"id":"LANG-LOGOS-0310","name":"ɬona-rena pola","x":17,"y":-5,"stage":"granddaughter"},
+    {"id":"LANG-LOGOS-0320","name":"ɬona-rena kona","x":9,"y":-10,"stage":"granddaughter"},
+    {"id":"LANG-LOGOS-0400","name":"rona","x":-9,"y":-4,"stage":"branch"},
+    {"id":"LANG-LOGOS-0500","name":"lona-ɬaka","x":1,"y":-11,"stage":"branch"},
+    {"id":"DEEP-THUN","name":"Tʰʊn","x":-3,"y":7,"stage":"deep"},
+    {"id":"DEEP-SHON","name":"Šon","x":-10,"y":5,"stage":"deep"},
+    {"id":"DEEP-SUN","name":"Sũ","x":5,"y":-4,"stage":"deep"},
+    {"id":"DEEP-TSUN","name":"Tsun","x":1,"y":2,"stage":"deep"},
+    {"id":"DEEP-LONAN","name":"ɬonàn","x":10,"y":0,"stage":"deep"},
+    {"id":"DEEP-SOREPO","name":"Sòrèpò","x":18,"y":-7,"stage":"deep"},
+    {"id":"DEEP-RON","name":"Rɔn","x":-8,"y":-2,"stage":"deep"},
+    {"id":"DEEP-ROON","name":"Rōn","x":-11,"y":-8,"stage":"deep"},
+    {"id":"DEEP-LONALAG","name":"Lonalag","x":3,"y":-12,"stage":"deep"},
+    {"id":"DEEP-NALAG","name":"Nã́lã́g","x":-2,"y":-13,"stage":"deep"}
+  ],
+  "contact_routes": [
+    {"id":"CON-0001","between":["ɬon","rona"],"kind":"linguistic_area","note":"山麓辺境：閉音節化と分裂能格の水平伝播"},
+    {"id":"CON-0002","between":["suna","ɬona-rena"],"kind":"trade","note":"河口交易：借用と方言連続体"},
+    {"id":"CON-0003","between":["ɬona-rena kona","lona-ɬaka"],"kind":"trade","note":"湾岸交易：密林産品と借用"},
+    {"id":"CON-0004","between":["ɬona-rena pola","ɬona-rena kona"],"kind":"trade","note":"島嶼―湾岸の航路"}
+  ],
+  "isoglosses": [
+    {"id":"ISO-0001","feature":"sela > sera","note":"草原枝：大河川に沿う等語線束（koro・kara と束）"},
+    {"id":"ISO-0002","feature":"qaso > ɬemi 治療的置換","note":"沿岸中央平野を囲む等語線、周縁に古形残存"},
+    {"id":"ISO-0003","feature":"xepa > hepa 語彙拡散","note":"草原：儀式語 na-xepa は周縁オアシスに残存"}
+  ]
+}
