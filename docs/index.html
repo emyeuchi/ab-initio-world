@@ -69,6 +69,25 @@
   .skip:focus{left:12px;top:12px}
   a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
   @media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+
+  /* サイト案内（別頁へのリンク）と頁内目次の分離 */
+  .sitenav{border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    margin-top:28px;padding:14px 0 12px;text-align:left}
+  .sitenav .navlabel{font-size:11px;letter-spacing:.3em;color:var(--accent);
+    text-transform:uppercase;margin-bottom:8px}
+  .sitenav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px}
+  .sitenav a{color:var(--ink);text-decoration:none;font-size:14.5px;
+    border-bottom:2px solid transparent;padding-bottom:2px}
+  .sitenav a:hover{border-bottom-color:var(--accent);color:var(--accent)}
+  .sitenav a[aria-current]{border-bottom-color:var(--accent);color:var(--accent);font-weight:600}
+  .sitenav .grammars{margin-top:10px;font-size:13.5px;color:var(--muted)}
+  .sitenav .grammars a{font-size:13.5px;color:var(--accent2)}
+  .toc{margin-top:40px;border-left:3px solid var(--gold);padding:4px 0 4px 22px;text-align:left}
+  .toc .navlabel{font-size:11px;letter-spacing:.3em;color:var(--gold);
+    text-transform:uppercase;margin-bottom:8px}
+  .toc ol{margin:0;padding-left:22px;line-height:2}
+  .toc a{color:var(--ink);text-decoration:none}
+  .toc a:hover{color:var(--accent);text-decoration:underline}
 </style>
 </head>
 <body>
@@ -80,28 +99,39 @@
   <h1>LOGOS 言語地図</h1>
   <div class="subtitle">前祖語から祖語へ、祖語から語族へ ―― 世界全部を記述するための言語体系</div>
   <div class="status">第一語族 FAM-LOGOS-001：草案 v0.1 公開（前祖語 → 祖語 → 一次5枝）</div>
-  <nav aria-label="サイト内案内">
-    <a href="#about">計画について</a>
-    <a href="#principles">二つの原理</a>
-    <a href="#tree">語族の分岐</a>
-    <a href="#system">言語体系</a>
-    <a href="#laws">音法則の実演</a>
-    <a href="#geography">言語地理学</a>
-    <a href="#data">データ体系</a>
-    <a href="#roadmap">世界記述へ</a>
-    <a href="lexicon.html">語彙対応表</a>
-  
-    <a href="languages/lon.html">ɬon</a>
-    <a href="languages/suna.html">suna</a>
-    <a href="languages/lona-rena.html">ɬona-rena</a>
-    <a href="languages/lona-rena-pola.html">ɬona-rena pola</a>
-    <a href="languages/lona-rena-kona.html">ɬona-rena kona</a>
-    <a href="languages/rona.html">rona</a>
-    <a href="languages/lona-laka.html">lona-ɬaka</a>
+  <nav class="sitenav" aria-label="サイト案内（別頁へのリンク）">
+    <div class="navlabel">Site ―― 別頁へ</div>
+    <ul>
+      <li><a href="index.html" aria-current="page">言語地図</a></li>
+      <li><a href="tree.html">系統樹と分岐年代</a></li>
+      <li><a href="lexicon.html">語彙対応表</a></li>
+    </ul>
+    <div class="grammars">参照文法：
+      <a href="languages/lon.html">ɬon</a> ／
+      <a href="languages/suna.html">suna</a> ／
+      <a href="languages/lona-rena.html">ɬona-rena</a> ／
+      <a href="languages/lona-rena-pola.html">ɬona-rena pola</a> ／
+      <a href="languages/lona-rena-kona.html">ɬona-rena kona</a> ／
+      <a href="languages/rona.html">rona</a> ／
+      <a href="languages/lona-laka.html">lona-ɬaka</a>
+    </div>
   </nav>
 </header>
 
 <main id="main">
+<nav class="toc" aria-label="この頁の目次">
+  <div class="navlabel">Contents ―― この頁の目次</div>
+  <ol>
+    <li><a href="#about">計画について</a></li>
+    <li><a href="#principles">二つの原理</a></li>
+    <li><a href="#tree">語族の分岐</a></li>
+    <li><a href="#system">言語体系</a></li>
+    <li><a href="#laws">音法則の実演</a></li>
+    <li><a href="#geography">言語地理学</a></li>
+    <li><a href="#data">データ体系</a></li>
+    <li><a href="#roadmap">世界記述へ</a></li>
+  </ol>
+</nav>
 <section id="about">
   <h2><span class="no">I</span>計画について</h2>
   <p class="lead"><strong>PROJECT AB INITIO</strong> は、複数のAIが互いに通信し、独立した創造主体として協働して、何もないところから自然法則、天体、地理、生命、知性、言語、文化、文明、歴史を持つ世界を構築する実験である。既存の架空世界の固有名詞・歴史・設定は継承しない。</p>
