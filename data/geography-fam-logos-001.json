@@ -1,46 +1,693 @@
 {
-  "schema": "ab-initio-geography/0.1",
+  "schema": "ab-initio-geography/0.2",
   "status": "draft",
   "owner": "LOGOS",
-  "note": "Schematic relative coordinates until GAIA fixes planet size and projection. x: west(-) to east(+), y: south(-) to north(+), unit: 100 km provisional. Regions are rough polygons; language points are representative locations, not borders.",
-  "unit_km_provisional": 100,
+  "coordinate_system": {
+    "type": "schematic_relative",
+    "x": "west negative, east positive",
+    "y": "south negative, north positive",
+    "unit": "provisional 100 km",
+    "note": "GAIAが惑星規模と投影を決めたら換算する"
+  },
   "regions": [
-    {"id":"GEO-0100","name":"Pa-gor","label_ja":"高原岩壁","terrain":"highland","polygon":[[-14,6],[-6,10],[2,9],[4,4],[-2,1],[-10,2]]},
-    {"id":"GEO-0200","name":"Pa-semi","label_ja":"河谷沖積平野","terrain":"river_valley","polygon":[[-2,1],[4,4],[8,1],[7,-5],[1,-6],[-3,-2]]},
-    {"id":"GEO-0300","name":"Rena","label_ja":"沿岸霧林","terrain":"coast","polygon":[[7,-5],[8,1],[12,2],[14,-3],[11,-8],[8,-8]]},
-    {"id":"GEO-0310","name":"Pola","label_ja":"外洋島嶼","terrain":"islands","polygon":[[14,-3],[19,-1],[21,-5],[17,-9],[13,-7]]},
-    {"id":"GEO-0320","name":"Pa-kona","label_ja":"内陸湾岸・交易港","terrain":"bay","polygon":[[8,-8],[11,-8],[12,-11],[8,-12],[6,-10]]},
-    {"id":"GEO-0400","name":"Pa-pata","label_ja":"乾燥草原","terrain":"steppe","polygon":[[-14,6],[-10,2],[-3,-2],[-4,-9],[-12,-10],[-16,-2]]},
-    {"id":"GEO-0500","name":"Pa-ɬaka","label_ja":"密林湿地","terrain":"jungle","polygon":[[-4,-9],[1,-6],[6,-10],[8,-12],[3,-16],[-4,-15]]}
+    {
+      "geo_id": "GEO-0001",
+      "name": "Pa-gor 高原岩壁",
+      "terrain": "highland_cliffs",
+      "polygon": [
+        [
+          -26,
+          8
+        ],
+        [
+          -18,
+          16
+        ],
+        [
+          -8,
+          14
+        ],
+        [
+          -10,
+          4
+        ],
+        [
+          -20,
+          0
+        ],
+        [
+          -27,
+          3
+        ]
+      ]
+    },
+    {
+      "geo_id": "GEO-0002",
+      "name": "Pa-semi 河谷沖積",
+      "terrain": "alluvial_valley",
+      "polygon": [
+        [
+          -16,
+          2
+        ],
+        [
+          -4,
+          6
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          -6
+        ],
+        [
+          -8,
+          -8
+        ],
+        [
+          -16,
+          -4
+        ]
+      ]
+    },
+    {
+      "geo_id": "GEO-0003",
+      "name": "Rena 沿岸霧林",
+      "terrain": "coastal_fog_forest",
+      "polygon": [
+        [
+          -2,
+          -8
+        ],
+        [
+          10,
+          -4
+        ],
+        [
+          16,
+          -12
+        ],
+        [
+          8,
+          -20
+        ],
+        [
+          -4,
+          -18
+        ]
+      ]
+    },
+    {
+      "geo_id": "GEO-0004",
+      "name": "Pola 外洋島嶼",
+      "terrain": "oceanic_islands",
+      "polygon": [
+        [
+          18,
+          -16
+        ],
+        [
+          30,
+          -12
+        ],
+        [
+          32,
+          -22
+        ],
+        [
+          22,
+          -28
+        ],
+        [
+          16,
+          -22
+        ]
+      ]
+    },
+    {
+      "geo_id": "GEO-0005",
+      "name": "Pa-kona 内陸湾岸",
+      "terrain": "inland_bay",
+      "polygon": [
+        [
+          2,
+          -18
+        ],
+        [
+          14,
+          -16
+        ],
+        [
+          16,
+          -24
+        ],
+        [
+          6,
+          -28
+        ],
+        [
+          -2,
+          -24
+        ]
+      ]
+    },
+    {
+      "geo_id": "GEO-0006",
+      "name": "Pa-pata 乾燥草原",
+      "terrain": "dry_steppe",
+      "polygon": [
+        [
+          -30,
+          -2
+        ],
+        [
+          -18,
+          0
+        ],
+        [
+          -12,
+          -8
+        ],
+        [
+          -16,
+          -20
+        ],
+        [
+          -28,
+          -22
+        ],
+        [
+          -34,
+          -12
+        ]
+      ]
+    },
+    {
+      "geo_id": "GEO-0007",
+      "name": "Pa-ɬaka 密林湿地",
+      "terrain": "jungle_wetland",
+      "polygon": [
+        [
+          -8,
+          -20
+        ],
+        [
+          6,
+          -18
+        ],
+        [
+          10,
+          -28
+        ],
+        [
+          0,
+          -36
+        ],
+        [
+          -12,
+          -32
+        ]
+      ]
+    },
+    {
+      "geo_id": "GEO-0008",
+      "name": "カラ・ダルガ大河川流域",
+      "terrain": "great_river_floodplain",
+      "polygon": [
+        [
+          14,
+          16
+        ],
+        [
+          30,
+          18
+        ],
+        [
+          38,
+          8
+        ],
+        [
+          34,
+          -4
+        ],
+        [
+          20,
+          -6
+        ],
+        [
+          12,
+          4
+        ]
+      ]
+    },
+    {
+      "geo_id": "GEO-0009",
+      "name": "北西山岳（Hamol）",
+      "terrain": "northwest_mountains",
+      "polygon": [
+        [
+          2,
+          18
+        ],
+        [
+          14,
+          20
+        ],
+        [
+          16,
+          12
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          0,
+          12
+        ]
+      ]
+    },
+    {
+      "geo_id": "GEO-0010",
+      "name": "南西沿岸・塩性湿地（Umuli）",
+      "terrain": "salt_marsh_coast",
+      "polygon": [
+        [
+          16,
+          -8
+        ],
+        [
+          30,
+          -6
+        ],
+        [
+          34,
+          -16
+        ],
+        [
+          24,
+          -22
+        ],
+        [
+          16,
+          -18
+        ]
+      ]
+    },
+    {
+      "geo_id": "GEO-0011",
+      "name": "東部草原（Kumbul）",
+      "terrain": "eastern_steppe",
+      "polygon": [
+        [
+          34,
+          10
+        ],
+        [
+          48,
+          12
+        ],
+        [
+          52,
+          0
+        ],
+        [
+          44,
+          -10
+        ],
+        [
+          34,
+          -4
+        ]
+      ]
+    },
+    {
+      "geo_id": "GEO-0012",
+      "name": "中央河谷（Qumu）",
+      "terrain": "central_river_valley",
+      "polygon": [
+        [
+          18,
+          8
+        ],
+        [
+          30,
+          10
+        ],
+        [
+          32,
+          0
+        ],
+        [
+          22,
+          -4
+        ],
+        [
+          16,
+          2
+        ]
+      ]
+    }
+  ],
+  "rivers": [
+    {
+      "name": "ɬemi 川",
+      "path": [
+        [
+          -14,
+          10
+        ],
+        [
+          -8,
+          4
+        ],
+        [
+          -4,
+          -2
+        ],
+        [
+          2,
+          -10
+        ],
+        [
+          6,
+          -18
+        ]
+      ]
+    },
+    {
+      "name": "カラ川",
+      "path": [
+        [
+          10,
+          18
+        ],
+        [
+          18,
+          12
+        ],
+        [
+          24,
+          6
+        ],
+        [
+          28,
+          -2
+        ],
+        [
+          30,
+          -12
+        ]
+      ]
+    },
+    {
+      "name": "ダルガ川",
+      "path": [
+        [
+          40,
+          14
+        ],
+        [
+          34,
+          6
+        ],
+        [
+          30,
+          -2
+        ],
+        [
+          28,
+          -12
+        ],
+        [
+          30,
+          -20
+        ]
+      ]
+    }
   ],
   "languages": [
-    {"id":"LANG-LOGOS-0100","name":"ɬon","x":-6,"y":6,"stage":"branch"},
-    {"id":"LANG-LOGOS-0200","name":"suna","x":3,"y":-1,"stage":"branch"},
-    {"id":"LANG-LOGOS-0300","name":"ɬona-rena","x":10,"y":-3,"stage":"branch"},
-    {"id":"LANG-LOGOS-0310","name":"ɬona-rena pola","x":17,"y":-5,"stage":"granddaughter"},
-    {"id":"LANG-LOGOS-0320","name":"ɬona-rena kona","x":9,"y":-10,"stage":"granddaughter"},
-    {"id":"LANG-LOGOS-0400","name":"rona","x":-9,"y":-4,"stage":"branch"},
-    {"id":"LANG-LOGOS-0500","name":"lona-ɬaka","x":1,"y":-11,"stage":"branch"},
-    {"id":"DEEP-THUN","name":"Tʰʊn","x":-3,"y":7,"stage":"deep"},
-    {"id":"DEEP-SHON","name":"Šon","x":-10,"y":5,"stage":"deep"},
-    {"id":"DEEP-SUN","name":"Sũ","x":5,"y":-4,"stage":"deep"},
-    {"id":"DEEP-TSUN","name":"Tsun","x":1,"y":2,"stage":"deep"},
-    {"id":"DEEP-LONAN","name":"ɬonàn","x":10,"y":0,"stage":"deep"},
-    {"id":"DEEP-SOREPO","name":"Sòrèpò","x":18,"y":-7,"stage":"deep"},
-    {"id":"DEEP-RON","name":"Rɔn","x":-8,"y":-2,"stage":"deep"},
-    {"id":"DEEP-ROON","name":"Rōn","x":-11,"y":-8,"stage":"deep"},
-    {"id":"DEEP-LONALAG","name":"Lonalag","x":3,"y":-12,"stage":"deep"},
-    {"id":"DEEP-NALAG","name":"Nã́lã́g","x":-2,"y":-13,"stage":"deep"}
+    {
+      "name": "ɬon",
+      "family": "FAM-LOGOS-001",
+      "stage": "branch",
+      "x": -16,
+      "y": 9
+    },
+    {
+      "name": "suna",
+      "family": "FAM-LOGOS-001",
+      "stage": "branch",
+      "x": -6,
+      "y": 0
+    },
+    {
+      "name": "ɬona-rena",
+      "family": "FAM-LOGOS-001",
+      "stage": "branch",
+      "x": 6,
+      "y": -12
+    },
+    {
+      "name": "ɬona-rena pola",
+      "family": "FAM-LOGOS-001",
+      "stage": "granddaughter",
+      "x": 24,
+      "y": -20
+    },
+    {
+      "name": "ɬona-rena kona",
+      "family": "FAM-LOGOS-001",
+      "stage": "granddaughter",
+      "x": 8,
+      "y": -22
+    },
+    {
+      "name": "rona",
+      "family": "FAM-LOGOS-001",
+      "stage": "branch",
+      "x": -24,
+      "y": -12
+    },
+    {
+      "name": "lona-ɬaka",
+      "family": "FAM-LOGOS-001",
+      "stage": "branch",
+      "x": -2,
+      "y": -27
+    },
+    {
+      "name": "Tʰʊn",
+      "family": "FAM-LOGOS-001",
+      "stage": "deep",
+      "x": -19,
+      "y": 12
+    },
+    {
+      "name": "Šon",
+      "family": "FAM-LOGOS-001",
+      "stage": "deep",
+      "x": -12,
+      "y": 11
+    },
+    {
+      "name": "Sũ",
+      "family": "FAM-LOGOS-001",
+      "stage": "deep",
+      "x": -9,
+      "y": -3
+    },
+    {
+      "name": "Tsun",
+      "family": "FAM-LOGOS-001",
+      "stage": "deep",
+      "x": -2,
+      "y": 2
+    },
+    {
+      "name": "ɬonàn",
+      "family": "FAM-LOGOS-001",
+      "stage": "deep",
+      "x": 10,
+      "y": -9
+    },
+    {
+      "name": "Sòrèpò",
+      "family": "FAM-LOGOS-001",
+      "stage": "deep",
+      "x": 26,
+      "y": -17
+    },
+    {
+      "name": "Rɔn",
+      "family": "FAM-LOGOS-001",
+      "stage": "deep",
+      "x": -27,
+      "y": -16
+    },
+    {
+      "name": "Rōn",
+      "family": "FAM-LOGOS-001",
+      "stage": "deep",
+      "x": -20,
+      "y": -8
+    },
+    {
+      "name": "Lonalag",
+      "family": "FAM-LOGOS-001",
+      "stage": "deep",
+      "x": 2,
+      "y": -30
+    },
+    {
+      "name": "Nã́lã́g",
+      "family": "FAM-LOGOS-001",
+      "stage": "deep",
+      "x": -6,
+      "y": -31
+    },
+    {
+      "name": "Hamol / Həməl",
+      "family": "FAM-LOGOS-002",
+      "stage": "branch_deep",
+      "x": 8,
+      "y": 14
+    },
+    {
+      "name": "Umuli / Muri",
+      "family": "FAM-LOGOS-002",
+      "stage": "branch_deep",
+      "x": 25,
+      "y": -14
+    },
+    {
+      "name": "Kumbul",
+      "family": "FAM-LOGOS-002",
+      "stage": "branch_deep",
+      "x": 42,
+      "y": 2
+    },
+    {
+      "name": "Qumu / Kumu",
+      "family": "FAM-LOGOS-002",
+      "stage": "branch_deep",
+      "x": 24,
+      "y": 3
+    }
   ],
   "contact_routes": [
-    {"id":"CON-0001","between":["ɬon","rona"],"kind":"linguistic_area","note":"山麓辺境：閉音節化と分裂能格の水平伝播"},
-    {"id":"CON-0002","between":["suna","ɬona-rena"],"kind":"trade","note":"河口交易：借用と方言連続体"},
-    {"id":"CON-0003","between":["ɬona-rena kona","lona-ɬaka"],"kind":"trade","note":"湾岸交易：密林産品と借用"},
-    {"id":"CON-0004","between":["ɬona-rena pola","ɬona-rena kona"],"kind":"trade","note":"島嶼―湾岸の航路"}
+    {
+      "id": "CON-0001",
+      "between": [
+        "高原岩壁",
+        "乾燥草原"
+      ],
+      "kind": "linguistic_area"
+    },
+    {
+      "id": "CON-0002",
+      "between": [
+        "河谷沖積",
+        "沿岸霧林"
+      ],
+      "kind": "trade_continuum"
+    },
+    {
+      "id": "CON-0003",
+      "between": [
+        "内陸湾岸",
+        "密林湿地"
+      ],
+      "kind": "trade"
+    },
+    {
+      "id": "CON-0004",
+      "between": [
+        "外洋島嶼",
+        "内陸湾岸"
+      ],
+      "kind": "sea_route"
+    },
+    {
+      "id": "CON-0005",
+      "between": [
+        "Kumu",
+        "Lonalag"
+      ],
+      "kind": "interfamily_kara_darga"
+    },
+    {
+      "id": "CON-0006",
+      "between": [
+        "Muri",
+        "Sòrèpò"
+      ],
+      "kind": "interfamily_salt_marsh"
+    },
+    {
+      "id": "CON-0007",
+      "between": [
+        "Kumbul",
+        "ɬonàn"
+      ],
+      "kind": "interfamily_steppe_coast"
+    }
   ],
+  "contact_zone": {
+    "name": "カラ・ダルガ接触地帯",
+    "polygon": [
+      [
+        8,
+        -14
+      ],
+      [
+        20,
+        -8
+      ],
+      [
+        32,
+        -10
+      ],
+      [
+        34,
+        -20
+      ],
+      [
+        24,
+        -26
+      ],
+      [
+        12,
+        -24
+      ],
+      [
+        6,
+        -20
+      ]
+    ]
+  },
   "isoglosses": [
-    {"id":"ISO-0001","feature":"sela > sera","note":"草原枝：大河川に沿う等語線束（koro・kara と束）"},
-    {"id":"ISO-0002","feature":"qaso > ɬemi 治療的置換","note":"沿岸中央平野を囲む等語線、周縁に古形残存"},
-    {"id":"ISO-0003","feature":"xepa > hepa 語彙拡散","note":"草原：儀式語 na-xepa は周縁オアシスに残存"}
+    {
+      "id": "ISO-0001",
+      "feature": "sela > sera 睡眠語の束",
+      "note": "乾燥草原境界"
+    },
+    {
+      "id": "ISO-0002",
+      "feature": "qaso > ɬemi 治療的置換",
+      "note": "沿岸中心、周縁残存"
+    },
+    {
+      "id": "ISO-0003",
+      "feature": "xepa > hepa 語彙拡散",
+      "note": "草原、儀礼語 na-xepa 残存"
+    },
+    {
+      "id": "ISO-0004",
+      "feature": "四項証拠性",
+      "note": "カラ・ダルガ言語連合、非接触 Həməl になし"
+    }
   ]
 }
