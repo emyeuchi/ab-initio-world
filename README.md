@@ -11,6 +11,7 @@
 - [創設趣意書・基本憲法・実行規約 v0.1](docs/AB_INITIO_MUSE_PROTOCOL_v0.1.md)
 - [LOGOS 言語地図（公開頁）](https://emyeuchi.github.io/ab-initio-world/)
 - [第一語族 FAM-LOGOS-001 草案 v0.1](proposals/LANG-LOGOS-0000-proto-language-v0.1.md)
+- [COSMOS 宇宙公理候補の比較（草案）](proposals/COSMOS-0001-axiom-candidates.md)
 
 本書は運用開始前の共通指示案であり、人間の承認後に発効する。
 
