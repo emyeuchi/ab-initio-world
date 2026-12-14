@@ -1,0 +1,1208 @@
+{
+  "family_id": "FAM-LOGOS-001",
+  "proto_language": "LANG-LOGOS-0000",
+  "status": "draft",
+  "owner": "LOGOS",
+  "roots": [
+    {
+      "root_id": "ROOT-0001",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ʔeka",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "掌",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0002",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qima",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "頭",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0003",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "sota",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "目・見る",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0004",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "neri",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "耳・聞く",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0005",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "peko",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "口",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0006",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "tima",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "歯",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0007",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬaki",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "舌",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0008",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "xona",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "鼻・匂う",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0009",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "beɬa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "首",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0010",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "gora",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "肩・背",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0011",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "dika",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "腕・手",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0012",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "jora",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "指",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0013",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "pota",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "腹",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0014",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qeɬi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "心臓・胸",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0015",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "mora",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "血",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0016",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "kana",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "骨",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0017",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬepa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "皮膚",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0018",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "toɬa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "脚・足",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0019",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "xiri",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "毛・髪",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0020",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "beka",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "息・呼吸",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0021",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "jaʔi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "自己・ここにいる者",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0022",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "soʔa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "相手・そちらにいる者",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0023",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "keʔi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "遠方・あちらにいる者",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0024",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "tano",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "近接・ここ",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0025",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ʔano",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "誰か・何か",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0026",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "xoma",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "疑問の素材・何か分からぬもの",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0027",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "nora",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "親族・集団",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0028",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "maɬe",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "母・養育者",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0029",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "pabo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "父・保護者",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0030",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "tiɬa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "子・幼い者",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0031",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "geʔo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "長老・年長者",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0032",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬina",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "伴侶・対の相手",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0033",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "kora",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "客人・外来者",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0034",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "bobo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "震える・恐怖",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0035",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "sela",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "眠る・横たわる",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0036",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qani",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "病む・痛む",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0037",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "doka",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "死ぬ",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0038",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬima",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "生きる・息づく",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0039",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "xara",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "笑う・喜ぶ",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0040",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "nesa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "泣く・悲しむ",
+      "semantic_field_ja": "身体・人称直示・親族・状態",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0041",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "xepa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "火・熱い",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0042",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "soɬa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "太陽・光",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0043",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qaso",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "水・噛む・摂取する",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0044",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "bira",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "雨",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0045",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬemi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "流れる・川",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0046",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "dema",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "風",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0047",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "pola",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "空・上",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0048",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "kepo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "闇・夜",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0049",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬora",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "星・遠い光",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0050",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "tora",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "雷・大きな音",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0051",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "pata",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "平らな面・地面",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0052",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "gori",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "山・高み",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0053",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "mana",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "暗い穴・奥・洞窟",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0054",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "doqo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "谷・窪み",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0055",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qeɬa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "崖・境界",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0056",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "rena",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "岸・縁",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0057",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬaka",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "森・木立",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0058",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "kolo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "転がる・移動する",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0059",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "momo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "丸い塊・果実様のもの・痕跡",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0060",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "rabo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "樹木",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0061",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬeɬa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "葉・薄いもの",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0062",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qora",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "根・下部",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0063",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬimo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "種・核",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0064",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "beɬo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "獣・四足のもの",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0065",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "toqe",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "鳥様のもの・飛ぶもの",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0066",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬiko",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "魚様のもの・泳ぐもの",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0067",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "gaxe",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "蛇様のもの・這うもの",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0068",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "xako",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "虫様のもの・小さい生き物",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0069",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "saqo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "肉・獲物の可食部",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0070",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "niqo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "脂肪・油",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0071",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "tola",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "焼く・調理する",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0072",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "saro",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "塩味・保存する",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0073",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qeɬo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "甘い・熟した",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0074",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "kaɬa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "石・硬い",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0075",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "taki",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "尖ったもの・刺す・叩く・作る",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0076",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "bego",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "打つ道具・棍棒",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0077",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "sili",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "細い筋・切る・道",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0078",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "nari",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "紐・結ぶもの",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0079",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "poto",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "器・容器",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0080",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬano",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "住処・囲い",
+      "semantic_field_ja": "自然・地形・動植物・食物・道具",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0081",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬapo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "探す・追跡する",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0082",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "beɬi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "行く",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0083",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "jena",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "来る",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0084",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "dola",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "与える",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0085",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qepa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "取る・掴む",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0086",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "bena",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "持つ・運ぶ",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0087",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "goka",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "壊す",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0088",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "pira",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "開ける",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0089",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "mika",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "閉じる",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0090",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "sika",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "傷つける",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0091",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "raqa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "殺す・仕留める",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0092",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "sena",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "見つける",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0093",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬona",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "話す・呼ぶ",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0094",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬeri",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "聞く・従う",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0095",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "rika",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "境界線・境目",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0096",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "taka",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "接触・触れる",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0097",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "peka",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "分離する・離れる",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0098",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "naba",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "結合する・結ぶ",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0099",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qona",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "内部・内側",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0100",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "pora",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "外部・外側",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0101",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "mela",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "変化する・変わる",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0102",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬoko",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "戻る・再帰する",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0103",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "gaba",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "大きい",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0104",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "misi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "小さい",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0105",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "najo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "今・新しい",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0106",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "sope",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "前・古い・先行する",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0107",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "gela",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "後・未来",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0108",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "sani",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "良い",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0109",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "xani",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "悪い",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0110",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "pina",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "一・単独",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0111",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "tibo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "二・対",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0112",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "koɬa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "三・少数",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0113",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "baro",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "多い・群れ",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0114",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qemi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "少ない・欠ける",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0115",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ɬaba",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "全て・全体",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0116",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "pita",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "一部・欠片",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0117",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "qomo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "幾つ（数量疑問）",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0118",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "ʔaʔa",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "否定・ない",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0119",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "leʔi",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "願望・欲する",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    },
+    {
+      "root_id": "ROOT-0120",
+      "lang_id": "LANG-LOGOS-0000",
+      "family_id": "FAM-LOGOS-001",
+      "ipa": "xomo",
+      "cv_template": "CVCV",
+      "core_gloss_ja": "何・どこ（疑問）",
+      "semantic_field_ja": "行為・関係・性質・数量時間・否定疑問",
+      "status": "draft"
+    }
+  ]
+}
